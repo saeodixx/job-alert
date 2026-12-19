@@ -1,4 +1,4 @@
-"""python -m job_alert [--dry-run] [--state PATH]"""
+"""python -m job_alert [--dry-run] [--state PATH] [--page PATH]"""
 import argparse
 import logging
 import os
@@ -11,7 +11,8 @@ import requests
 from dotenv import load_dotenv
 
 from . import saramin
-from .notify import ConsoleNotifier, Telegram
+from .notify import ConsoleNotifier, SilentNotifier, Telegram
+from .page import render
 from .run import FetchResult, run
 from .state import load_state, save_state
 
@@ -23,6 +24,7 @@ def main(argv=None) -> int:
     p = argparse.ArgumentParser(prog="job_alert")
     p.add_argument("--dry-run", action="store_true", help="보내지 않고 화면에 출력, 상태 저장 안 함")
     p.add_argument("--state", default="state/seen.json")
+    p.add_argument("--page", help="공고 목록 페이지를 쓸 경로")
     args = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
     load_dotenv()
@@ -32,11 +34,11 @@ def main(argv=None) -> int:
         notifier = ConsoleNotifier()
     else:
         token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
-        if not token or not chat:
-            print("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID 가 없습니다 (.env 또는 GitHub Secrets).",
+        if bool(token) != bool(chat):
+            print("TELEGRAM_BOT_TOKEN 과 TELEGRAM_CHAT_ID 는 둘 다 넣거나 둘 다 비워야 합니다.",
                   file=sys.stderr)
             return 2
-        notifier = Telegram(token, chat, session)
+        notifier = Telegram(token, chat, session) if token else SilentNotifier()
 
     def fetch(keyword: str, career: str) -> FetchResult:
         html = saramin.fetch(keyword, career, session)
@@ -47,10 +49,16 @@ def main(argv=None) -> int:
     state_path = Path(args.state)
     state = load_state(state_path)
     before = len(state.seen)
-    run(fetch, notifier, state, datetime.now(KST).date(), KEYWORDS, sleep=time.sleep)
+    now = datetime.now(KST)
+    run(fetch, notifier, state, now.date(), KEYWORDS, sleep=time.sleep,
+        found_at=now.strftime("%Y-%m-%d %H:%M"))
     logging.info("본 공고 %d → %d", before, len(state.seen))
     if not args.dry_run:
         logging.info("상태 %s", "저장함" if save_state(state, state_path) else "변화 없음")
+        if args.page:
+            page = Path(args.page)
+            page.parent.mkdir(parents=True, exist_ok=True)
+            page.write_text(render(state, now.date()), encoding="utf-8")
     return 0
 
 

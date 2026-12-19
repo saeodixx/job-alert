@@ -35,19 +35,19 @@ jobs:
             git show FETCH_HEAD:state/seen.json > state/seen.json || rm -f state/seen.json
           fi
 
-      - name: 새 공고 찾고 알리기
+      - name: 새 공고 찾아 페이지에 적기 (텔레그램은 토큰이 있을 때만)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python -m job_alert --state state/seen.json
+        run: python -m job_alert --state state/seen.json --page state/page.md
 
-      - name: 본 공고 목록 저장 (바뀌었을 때만)
+      - name: 본 공고 목록과 공개 페이지 저장 (바뀌었을 때만)
         if: always()
         run: |
-          [ -f state/seen.json ] || exit 0
+          [ -f state/page.md ] || exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp state/seen.json "$RUNNER_TEMP/seen.json"
+          cp state/seen.json state/page.md "$RUNNER_TEMP/"
           if git fetch --depth=1 origin state 2>/dev/null; then
             git worktree add --detach "$RUNNER_TEMP/st" FETCH_HEAD
           else
@@ -55,7 +55,8 @@ jobs:
           fi
           cd "$RUNNER_TEMP/st"
           mkdir -p state && cp "$RUNNER_TEMP/seen.json" state/seen.json
-          git add state/seen.json
+          cp "$RUNNER_TEMP/page.md" README.md
+          git add state/seen.json README.md
           git diff --cached --quiet || { git commit -qm "state: $(date -u +%FT%TZ)" && git push origin HEAD:state; }
 
       - name: 한 달에 한 번 main 에 실행 기록 (60일 비활동 시 스케줄 꺼짐 방지)

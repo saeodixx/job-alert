@@ -4,6 +4,8 @@ from dataclasses import dataclass, field
 from datetime import date, timedelta
 from pathlib import Path
 
+KEEP_LISTED_DAYS = 7
+
 
 @dataclass
 class State:
@@ -11,11 +13,13 @@ class State:
     seeded: set[str] = field(default_factory=set)  # "saramin|검색어|new"
     failures: dict[str, int] = field(default_factory=dict)
     warned: set[str] = field(default_factory=set)
+    listed: list[dict] = field(default_factory=list)  # 공개 페이지에 보일 공고
 
 
 def _dump(state: State) -> str:
     data = {"seen": dict(sorted(state.seen.items())), "seeded": sorted(state.seeded),
-            "failures": dict(sorted(state.failures.items())), "warned": sorted(state.warned)}
+            "failures": dict(sorted(state.failures.items())), "warned": sorted(state.warned),
+            "listed": state.listed}
     return json.dumps(data, ensure_ascii=False, indent=1) + "\n"
 
 
@@ -23,7 +27,8 @@ def load_state(path: Path) -> State:
     try:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
         return State(seen=dict(data.get("seen", {})), seeded=set(data.get("seeded", [])),
-                     failures=dict(data.get("failures", {})), warned=set(data.get("warned", [])))
+                     failures=dict(data.get("failures", {})), warned=set(data.get("warned", [])),
+                     listed=list(data.get("listed", [])))
     except (OSError, ValueError, AttributeError, TypeError):
         return State()
 
@@ -41,3 +46,5 @@ def save_state(state: State, path: Path) -> bool:
 def prune(state: State, today: date, days: int = 60) -> None:
     cutoff = (today - timedelta(days=days)).isoformat()
     state.seen = {k: d for k, d in state.seen.items() if d >= cutoff}
+    listed_cutoff = (today - timedelta(days=KEEP_LISTED_DAYS)).isoformat()
+    state.listed = [e for e in state.listed if e["found"][:10] >= listed_cutoff]

@@ -41,6 +41,13 @@ class Telegram:
         return bool(r.ok)
 
 
+class SilentNotifier:
+    """텔레그램을 쓰지 않을 때: 공개 페이지에만 적는다."""
+
+    def send(self, text: str) -> bool:
+        return True
+
+
 class ConsoleNotifier:
     """--dry-run 용: 보내지 않고 화면에 찍는다."""
 

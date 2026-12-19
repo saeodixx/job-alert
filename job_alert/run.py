@@ -6,6 +6,7 @@ from typing import Callable
 
 from .models import Job
 from .notify import format_digest, format_job
+from .page import entry
 from .rules import select
 from .state import State, prune
 
@@ -30,10 +31,12 @@ def _combo(keyword: str, career: str) -> str:
 
 
 def run(fetch_fn: Callable[[str, str], FetchResult], notifier, state: State, today: date,
-        keywords: list[str], sleep=None) -> State:
+        keywords: list[str], sleep=None, found_at: str | None = None) -> State:
     prune(state, today)
     stamp = today.isoformat()
+    found = found_at or stamp
     candidates: list[Job] = []
+    first_seen: list[Job] = []
 
     for i, (keyword, career) in enumerate((k, c) for k in keywords for c in CAREERS):
         if i and sleep:
@@ -61,19 +64,24 @@ def run(fetch_fn: Callable[[str, str], FetchResult], notifier, state: State, tod
 
         if combo not in state.seeded:  # 처음 보는 조합: 알리지 않고 기록만
             for job in result.jobs:
+                if job.key not in state.seen:
+                    first_seen.append(job)
                 state.seen.setdefault(job.key, stamp)
             state.seeded.add(combo)
         else:
             candidates.extend(result.jobs)
 
+    state.listed += [entry(c, j, found, new=False) for c, j in select(first_seen)]
     fresh = [(c, j) for c, j in select(candidates) if j.key not in state.seen]
     for category, job in fresh[:MAX_SINGLE]:
         if notifier.send(format_job(category, job)):
             state.seen[job.key] = stamp
+            state.listed.append(entry(category, job, found, new=True))
     rest = fresh[MAX_SINGLE:]
     for start in range(0, len(rest), DIGEST_SIZE):
         chunk = rest[start:start + DIGEST_SIZE]
         if notifier.send(format_digest(chunk)):
-            for _, job in chunk:
+            for category, job in chunk:
                 state.seen[job.key] = stamp
+                state.listed.append(entry(category, job, found, new=True))
     return state

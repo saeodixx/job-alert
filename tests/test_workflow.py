@@ -35,3 +35,9 @@ def test_no_overlapping_runs_and_manual_trigger():
     assert "group: job-alert" in text and "cancel-in-progress: false" in text
     assert "workflow_dispatch" in text
     assert "secrets.TELEGRAM_BOT_TOKEN" in text
+
+
+def test_page_is_published_to_state_branch():
+    text = WF.read_text(encoding="utf-8")
+    assert "--page state/page.md" in text
+    assert "git add state/seen.json README.md" in text
