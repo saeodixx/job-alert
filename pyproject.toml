@@ -1,0 +1,8 @@
+[project]
+name = "job-alert"
+version = "0.1.0"
+description = "사람인 새 공고(Flutter/백엔드, 수도권, 신입) 텔레그램 알림"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

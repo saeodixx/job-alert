@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html><body>
+<!-- trimmed from saramin search page for tests -->
+<div class="content_wrap">
+<section class="section_search" id="recruit_info">
+<div class="header">
+<h2 class="tit_section">채용정보</h2>
+<span class="cnt_result">총 19건</span>
+<div class="wrap_result_filter">
+<div class="item">
+<div class="inpChk small">
+<input checked="checked" class="company_cd checkbox" id="default" name="company_cd[]" position="recruit" type="checkbox" value="0,1,2,3,4,5,6,7"/>
+<label class="lbl" for="default">일반 채용정보</label>
+</div>
+</div>
+<div class="item">
+<div class="inpChk small">
+<input checked="checked" class="company_cd checkbox" id="dispatch" name="company_cd[]" position="recruit" type="checkbox" value="9"/>
+<label class="lbl" for="dispatch">파견/대행</label>
+</div>
+</div>
+<div class="item">
+<div class="inpChk small">
+<input checked="checked" class="company_cd checkbox" id="headhunting" name="company_cd[]" position="recruit" type="checkbox" value="10"/>
+<label class="lbl" for="headhunting">헤드헌팅</label>
+</div>
+</div>
+</div>
+</div>
+<div class="wrap_sorting">
+<button class="btn_smaller_type01 btn_ai_head_hunting" type="button">
+<span class="icon_check"></span>
+                취업축하금만 보기
+                
+</button>
+<button class="btn_smaller_type01 btn_quick_apply" type="button">
+<span class="icon_check"></span><span class="badge_apply">입사지원</span> 만 보기
+            </button>
+<button class="btn_smaller_type01 btn_except_read" type="button">
+<span class="icon_check"></span>조회한 공고 제외
+            </button>
+<button class="btn_smaller_type01 btn_has_pay" type="button">
+<span class="icon_check"></span>급여 공개만 보기
+            </button>
+<div class="wrap_result_filter">
+<div class="item">
+<button class="btn_filter" type="button">기업형태 전체</button>
+<div class="layer_filter company_type">
+<ul>
+<li class="selected">
+<button class="track_event" data-track_event="total_search|search_recruit|companytype_filter|1" position="recruit" target="company_type" type="button" value="">
+                                        기업형태 전체                                    </button>
+</li>
+<li>
+<button class="track_event" data-track_event="total_search|search_recruit|companytype_filter|2" position="recruit" target="company_type" type="button" value="scale001">
+                                        대기업                                    </button>
+</li>
+<li>
+<button class="track_event" data-track_event="total_search|search_recruit|companytype_filter|3" position="recruit" target="company_type" type="button" value="foreign">
+                                        외국계                                    </button>
+</li>
+<li>
+<button class="track_event" data-track_event="total_search|search_recruit|companytype_filter|4" position="recruit" target="company_type" type="button" value="scale003">
+                                        중견·중소                                    </button>
+</li>
+<li>
+<button class="track_event" data-track_event="total_search|search_recruit|companytype_filter|5" position="recruit" target="company_type" type="button" value="public">
+                                        공사·공기업                                    </button>
+</li>
+</ul>
+</div>
+</div>
+<div class="item">
+<button class="btn_filter" type="button">관련도순</button>
+<div class="layer_filter sort">
+<ul>
+<li class="selected">
+<button position="recruit" target="sort" type="button" value="relation">관련도순</button>
+</li>
+<li>
+<button position="recruit" target="sort" type="button" value="accuracy">정확도순</button>
+</li>
+<li>
+<button position="recruit" target="sort" type="button" value="reg_dt">등록일순</button>
+</li>
+<li>
+<button position="recruit" target="sort" type="button" value="edit_dt">수정일순</button>
+</li>
+<li>
+<button position="recruit" target="sort" type="button" value="closing_dt">마감일순</button>
+</li>
+<li>
+<button position="recruit" target="sort" type="button" value="apply_cnt">지원자순</button>
+</li>
+<li>
+<button position="recruit" target="sort" type="button" value="employ_cnt">사원수순</button>
+</li>
+</ul>
+</div>
+</div>
+<div class="item">
+<button class="btn_filter" type="button">40개씩</button>
+<div class="layer_filter count">
+<ul>
+<li>
+<button position="recruit" target="count" type="button" value="10">10개씩</button>
+</li>
+<li>
+<button position="recruit" target="count" type="button" value="20">20개씩</button>
+</li>
+<li>
+<button position="recruit" target="count" type="button" value="30">30개씩</button>
+</li>
+<li class="selected">
+<button position="recruit" target="count" type="button" value="40">40개씩</button>
+</li>
+<li>
+<button position="recruit" target="count" type="button" value="50">50개씩</button>
+</li>
+<li>
+<button position="recruit" target="count" type="button" value="80">80개씩</button>
+</li>
+<li>
+<button position="recruit" target="count" type="button" value="100">100개씩</button>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div id="recruit_info_list" main-search="n" other-count="0">
+<div class="content">
+<div class="item_recruit" data-data_layer="keyword_free|paid_n_quick" value="55855807">
+<div class="area_badge">
+<span class="badge reward" onclick="try{pushDataLayer('ga_lead', 'search_recruit', 'it-headhunting', 'tag');}catch(e){} location.href='/zf_user/jobs/theme/it-headhunting';">
+
+                합격 시 50만원            </span>
+</div>
+<div class="area_job">
+<h2 class="job_tit">
+<a class="data_layer" data-data_layer="keyword_free|paid_n" href="/zf_user/jobs/relay/view?view_type=search&amp;rec_idx=55855807&amp;location=ts&amp;searchword=Flutter&amp;searchType=search&amp;paid_fl=n&amp;search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a" onclick="try{s_trackApply(this, 'search', 'generic')}catch(e){};" rel="" target="_blank" title="클라이언트(flutter) 개발자 신입 채용"><span>클라이언트(<b>flutter</b>) 개발자 신입 채용</span></a> </h2>
+<div class="toolTipWrap wrap_scrap">
+<a class="icon_scrap_star" data-pattern='{"t_category":"search","t_content":"generic","t_scnid":"","search_uuid":"957154d5-8e99-4584-b0b5-121f5131dc6a","t_ref":"search"}' onclick="Saramin.btnJob('scrap',this,'','list');" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" rec_idx="55855807" scraped="n" style="cursor:pointer" title="스크랩">
+<img alt="스크랩" src="//www.saraminimage.co.kr/common/bul_sri_star.png"/>
+</a>
+<div class="toolTip sri_tooltip_scrap">
+<span class="tail tail_bottom_center"></span>
+<div class="toolTipCont txtCenter">스크랩</div>
+</div>
+</div>
+<div class="job_date">
+<span class="date">~ 01/14(목)</span>
+<button class="sri_btn_xs" onclick="try{quickApplyForm('55855807','','t_category=search\u0026t_content=generic\u0026t_scnid=\u0026search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a\u0026t_ref=search', 'searchType=search\u0026searchword=Flutter'); return false;} catch (e) {}; return false;" onmousedown="try{n_trackEvent('apply','list','quick_apply');}catch(e){}" title="클릭하면 입사지원할 수 있는 창이 뜹니다."><span class="sri_btn_immediately">입사지원</span></button> </div>
+<div class="job_condition">
+<span><a href="/zf_user/area-recruit/area-list/area/101000/areamode/mcode" target="_blank">서울</a> <a href="/zf_user/area-recruit/area-list/area/101040" target="_blank">강서구</a></span> <span>신입</span> <span>학력무관</span> <span>계약직</span> </div>
+<div class="job_sector">
+<b><a href="/zf_user/jobs/list/job-category?cat_kewd=220" target="_blank">Flutter</a></b>, <a href="/zf_user/jobs/list/job-category?cat_kewd=278" target="_blank">React-Native</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=2255" target="_blank">크로스플랫폼</a>, <a href="/zf_user/jobs/list/industry?ind_key=30116" target="_blank">솔루션업체</a>, <a href="/zf_user/jobs/list/industry?ind_key=30118" target="_blank">소프트웨어개발</a> <span class="job_day">수정일 26/12/16</span> </div>
+</div>
+<div class="area_corp">
+<strong class="corp_name">
+<a class="track_event data_layer" data-data_layer="recruit_com|com_name" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=bDlWMWlMSHVYMnJPZllxSGxWeHA4UT09" target="_blank">
+                            (주)스쿨버스                        </a>
+</strong>
+<div class="toolTipWrap wrap_interested_corp"><button aria-pressed="false" class="interested_corp" csn="bDlWMWlMSHVYMnJPZllxSGxWeHA4UT09" del_fl="n" first_nudge="off" onclick="try{Saramin.btnJob('favor', this, '', 'list');}catch(e){}" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" title="관심기업 등록" type="button"><span>관심기업 등록</span></button><div class="toolTip"><span class="tail tail_bottom_center"></span><div class="toolTipCont txtCenter">관심기업 등록</div></div></div> <div class="area_btn" value="bDlWMWlMSHVYMnJPZllxSGxWeHA4UT09">
+<div class="area_corp_info">
+<a class="btn_info track_event data_layer company_popup" data-data_layer="recruit_com|com_info" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=bDlWMWlMSHVYMnJPZllxSGxWeHA4UT09" target="_blank">
+                                    기업정보
+                                </a>
+<div class="lpop_corp_info area_preview">
+</div>
+</div>
+<button class="btn_recruit track_event" data-csn_encrypt="bDlWMWlMSHVYMnJPZllxSGxWeHA4UT09" data-track_event="total_search|search_recruit|com_recruit_collect_btn" type="button">
+                                공고 모아보기 +
+                            </button>
+</div>
+</div>
+<div class="similar_recruit"></div>
+</div>
+<div class="item_recruit" data-data_layer="keyword_free|paid_n_quick" value="55378653">
+<div class="area_badge">
+<span class="badge">
+
+                급성장중            </span>
+</div>
+<div class="area_job">
+<h2 class="job_tit">
+<a class="data_layer" data-data_layer="keyword_free|paid_n" href="/zf_user/jobs/relay/view?view_type=search&amp;rec_idx=55378653&amp;location=ts&amp;searchword=Flutter&amp;searchType=search&amp;paid_fl=n&amp;search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a" onclick="try{s_trackApply(this, 'search', 'generic')}catch(e){};" rel="" target="_blank" title="[캐시워크애즈] iOS개발 채용전환형 인턴"><span>[캐시워크애즈] iOS개발 채용전환형 인턴</span></a> </h2>
+<div class="toolTipWrap wrap_scrap">
+<a class="icon_scrap_star" data-pattern='{"t_category":"search","t_content":"generic","t_scnid":"","search_uuid":"957154d5-8e99-4584-b0b5-121f5131dc6a","t_ref":"search"}' onclick="Saramin.btnJob('scrap',this,'','list');" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" rec_idx="55378653" scraped="n" style="cursor:pointer" title="스크랩">
+<img alt="스크랩" src="//www.saraminimage.co.kr/common/bul_sri_star.png"/>
+</a>
+<div class="toolTip sri_tooltip_scrap">
+<span class="tail tail_bottom_center"></span>
+<div class="toolTipCont txtCenter">스크랩</div>
+</div>
+</div>
+<div class="job_date">
+<span class="date">~ 12/22(화)</span>
+<a class="sri_btn_xs" href="/zf_user/jobs/relay/view?view_type=etc&amp;rec_idx=55378653&amp;searchType=search&amp;searchword=Flutter&amp;search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a" onclick="try{s_trackApply(this, 'search', 'generic');}catch(e){};" rel="nofollow" target="_blank" title="홈페이지 지원"><span class="sri_btn_homepage_apply">홈페이지 지원</span></a> </div>
+<div class="job_condition">
+<span><a href="/zf_user/area-recruit/area-list/area/101000/areamode/mcode" target="_blank">서울</a> <a href="/zf_user/area-recruit/area-list/area/101010" target="_blank">강남구</a></span> <span>신입</span> <span>초대졸↑</span> <span>인턴직</span> </div>
+<div class="job_sector">
+<b><a href="/zf_user/jobs/list/job-category?cat_kewd=220" target="_blank">Flutter</a></b>, <b><a href="/zf_user/jobs/list/job-category?cat_kewd=86" target="_blank">앱개발</a></b>, <a href="/zf_user/jobs/list/job-category?cat_kewd=87" target="_blank">웹개발</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=92" target="_blank">프론트엔드</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=234" target="_blank">iOS</a> 외                    <span class="job_day">수정일 26/11/16</span> </div>
+</div>
+<div class="area_corp">
+<strong class="corp_name">
+<a class="track_event data_layer" data-data_layer="recruit_com|com_name" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=M2ttVnFiU3hHVUp2SE5xZkZFQ01MQT09" target="_blank">
+                            넛지헬스케어(주)                        </a>
+</strong>
+<div class="toolTipWrap wrap_interested_corp"><button aria-pressed="false" class="interested_corp" csn="M2ttVnFiU3hHVUp2SE5xZkZFQ01MQT09" del_fl="n" first_nudge="off" onclick="try{Saramin.btnJob('favor', this, '', 'list');}catch(e){}" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" title="관심기업 등록" type="button"><span>관심기업 등록</span></button><div class="toolTip"><span class="tail tail_bottom_center"></span><div class="toolTipCont txtCenter">관심기업 등록</div></div></div> <span class="corp_affiliate">넛지홀딩스</span>
+<div class="area_btn" value="M2ttVnFiU3hHVUp2SE5xZkZFQ01MQT09">
+<div class="area_corp_info">
+<a class="btn_info track_event data_layer company_popup" data-data_layer="recruit_com|com_info" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=M2ttVnFiU3hHVUp2SE5xZkZFQ01MQT09" target="_blank">
+                                    기업정보
+                                </a>
+<div class="lpop_corp_info area_preview">
+</div>
+</div>
+<button class="btn_recruit track_event" data-csn_encrypt="M2ttVnFiU3hHVUp2SE5xZkZFQ01MQT09" data-track_event="total_search|search_recruit|com_recruit_collect_btn" type="button">
+                                공고 모아보기 +
+                            </button>
+</div>
+</div>
+<div class="similar_recruit"></div>
+</div>
+<div class="item_recruit" data-data_layer="keyword_free|paid_n_quick" value="55690434">
+<div class="area_badge">
+<span class="badge reward" onclick="try{pushDataLayer('ga_lead', 'search_recruit', 'it-headhunting', 'tag');}catch(e){} location.href='/zf_user/jobs/theme/it-headhunting';">
+
+                합격 시 50만원            </span>
+</div>
+<div class="area_job">
+<h2 class="job_tit">
+<a class="data_layer" data-data_layer="keyword_free|paid_n" href="/zf_user/jobs/relay/view?view_type=search&amp;rec_idx=55690434&amp;location=ts&amp;searchword=Flutter&amp;searchType=search&amp;paid_fl=n&amp;search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a" onclick="try{s_trackApply(this, 'search', 'generic')}catch(e){};" rel="" target="_blank" title="크로스플랫폼 앱 개발자 채용[신입]"><span>크로스플랫폼 앱 개발자 채용[신입]</span></a> </h2>
+<div class="toolTipWrap wrap_scrap">
+<a class="icon_scrap_star" data-pattern='{"t_category":"search","t_content":"generic","t_scnid":"","search_uuid":"957154d5-8e99-4584-b0b5-121f5131dc6a","t_ref":"search"}' onclick="Saramin.btnJob('scrap',this,'','list');" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" rec_idx="55690434" scraped="n" style="cursor:pointer" title="스크랩">
+<img alt="스크랩" src="//www.saraminimage.co.kr/common/bul_sri_star.png"/>
+</a>
+<div class="toolTip sri_tooltip_scrap">
+<span class="tail tail_bottom_center"></span>
+<div class="toolTipCont txtCenter">스크랩</div>
+</div>
+</div>
+<div class="job_date">
+<span class="date">~ 12/26(토)</span>
+<button class="sri_btn_xs" onclick="try{quickApplyForm('55690434','','t_category=search\u0026t_content=generic\u0026t_scnid=\u0026search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a\u0026t_ref=search', 'searchType=search\u0026searchword=Flutter'); return false;} catch (e) {}; return false;" onmousedown="try{n_trackEvent('apply','list','quick_apply');}catch(e){}" title="클릭하면 입사지원할 수 있는 창이 뜹니다."><span class="sri_btn_immediately">입사지원</span></button> </div>
+<div class="job_condition">
+<span><a href="/zf_user/area-recruit/area-list/area/101000/areamode/mcode" target="_blank">서울</a> <a href="/zf_user/area-recruit/area-list/area/101200" target="_blank">영등포구</a></span> <span>신입</span> <span>대졸↑</span> <span>정규직</span> </div>
+<div class="job_sector">
+<b><a href="/zf_user/jobs/list/job-category?cat_kewd=86" target="_blank">앱개발</a></b>, <a href="/zf_user/jobs/list/job-category?cat_kewd=2255" target="_blank">크로스플랫폼</a>, <a href="/zf_user/jobs/list/industry?ind_key=70301" target="_blank">건강보조식품</a> <span class="job_day">수정일 26/11/27</span> </div>
+</div>
+<div class="area_corp">
+<strong class="corp_name">
+<a class="track_event data_layer" data-data_layer="recruit_com|com_name" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" target="_blank">
+                            (주)건강누리                        </a>
+</strong>
+<div class="toolTipWrap wrap_interested_corp"><button aria-pressed="false" class="interested_corp" csn="V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" del_fl="n" first_nudge="off" onclick="try{Saramin.btnJob('favor', this, '', 'list');}catch(e){}" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" title="관심기업 등록" type="button"><span>관심기업 등록</span></button><div class="toolTip"><span class="tail tail_bottom_center"></span><div class="toolTipCont txtCenter">관심기업 등록</div></div></div> <div class="area_btn" value="V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09">
+<div class="area_corp_info">
+<a class="btn_info track_event data_layer company_popup" data-data_layer="recruit_com|com_info" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" target="_blank">
+                                    기업정보
+                                </a>
+<div class="lpop_corp_info area_preview">
+</div>
+</div>
+<button class="btn_recruit track_event" data-csn_encrypt="V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" data-track_event="total_search|search_recruit|com_recruit_collect_btn" type="button">
+                                공고 모아보기 +
+                            </button>
+</div>
+</div>
+<div class="similar_recruit"></div>
+</div>
+<div class="item_recruit" data-data_layer="keyword_free|paid_n_quick" value="55690503">
+<div class="area_badge">
+<span class="badge reward" onclick="try{pushDataLayer('ga_lead', 'search_recruit', 'it-headhunting', 'tag');}catch(e){} location.href='/zf_user/jobs/theme/it-headhunting';">
+
+                합격 시 50만원            </span>
+</div>
+<div class="area_job">
+<h2 class="job_tit">
+<a class="data_layer" data-data_layer="keyword_free|paid_n" href="/zf_user/jobs/relay/view?view_type=search&amp;rec_idx=55690503&amp;location=ts&amp;searchword=Flutter&amp;searchType=search&amp;paid_fl=n&amp;search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a" onclick="try{s_trackApply(this, 'search', 'generic')}catch(e){};" rel="" target="_blank" title="S/W 개발자 채용[신입]"><span>S/W 개발자 채용[신입]</span></a> </h2>
+<div class="toolTipWrap wrap_scrap">
+<a class="icon_scrap_star" data-pattern='{"t_category":"search","t_content":"generic","t_scnid":"","search_uuid":"957154d5-8e99-4584-b0b5-121f5131dc6a","t_ref":"search"}' onclick="Saramin.btnJob('scrap',this,'','list');" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" rec_idx="55690503" scraped="n" style="cursor:pointer" title="스크랩">
+<img alt="스크랩" src="//www.saraminimage.co.kr/common/bul_sri_star.png"/>
+</a>
+<div class="toolTip sri_tooltip_scrap">
+<span class="tail tail_bottom_center"></span>
+<div class="toolTipCont txtCenter">스크랩</div>
+</div>
+</div>
+<div class="job_date">
+<span class="date">~ 12/26(토)</span>
+<button class="sri_btn_xs" onclick="try{quickApplyForm('55690503','','t_category=search\u0026t_content=generic\u0026t_scnid=\u0026search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a\u0026t_ref=search', 'searchType=search\u0026searchword=Flutter'); return false;} catch (e) {}; return false;" onmousedown="try{n_trackEvent('apply','list','quick_apply');}catch(e){}" title="클릭하면 입사지원할 수 있는 창이 뜹니다."><span class="sri_btn_immediately">입사지원</span></button> </div>
+<div class="job_condition">
+<span><a href="/zf_user/area-recruit/area-list/area/101000/areamode/mcode" target="_blank">서울</a> <a href="/zf_user/area-recruit/area-list/area/101200" target="_blank">영등포구</a></span> <span>신입</span> <span>대졸↑</span> <span>정규직</span> </div>
+<div class="job_sector">
+<a href="/zf_user/jobs/list/job-category?cat_kewd=167" target="_blank">S/W</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=204" target="_blank">C#</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=205" target="_blank">C++</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=253" target="_blank">MFC</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=275" target="_blank">Qt</a> 외                    <span class="job_day">수정일 26/11/27</span> </div>
+</div>
+<div class="area_corp">
+<strong class="corp_name">
+<a class="track_event data_layer" data-data_layer="recruit_com|com_name" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" target="_blank">
+                            (주)건강누리                        </a>
+</strong>
+<div class="toolTipWrap wrap_interested_corp"><button aria-pressed="false" class="interested_corp" csn="V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" del_fl="n" first_nudge="off" onclick="try{Saramin.btnJob('favor', this, '', 'list');}catch(e){}" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" title="관심기업 등록" type="button"><span>관심기업 등록</span></button><div class="toolTip"><span class="tail tail_bottom_center"></span><div class="toolTipCont txtCenter">관심기업 등록</div></div></div> <div class="area_btn" value="V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09">
+<div class="area_corp_info">
+<a class="btn_info track_event data_layer company_popup" data-data_layer="recruit_com|com_info" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" target="_blank">
+                                    기업정보
+                                </a>
+<div class="lpop_corp_info area_preview">
+</div>
+</div>
+<button class="btn_recruit track_event" data-csn_encrypt="V1QyQWUydGM2OURCSjdIV0FsQ2ltZz09" data-track_event="total_search|search_recruit|com_recruit_collect_btn" type="button">
+                                공고 모아보기 +
+                            </button>
+</div>
+</div>
+<div class="similar_recruit"></div>
+</div>
+<div class="item_recruit" data-data_layer="keyword_free|paid_n_quick" value="55686287">
+<div class="area_badge">
+<span class="badge">
+
+                IT개발·데이터 스크랩 급상승            </span>
+</div>
+<div class="area_job">
+<h2 class="job_tit">
+<a class="data_layer" data-data_layer="keyword_free|paid_n" href="/zf_user/jobs/relay/view?view_type=search&amp;rec_idx=55686287&amp;location=ts&amp;searchword=Flutter&amp;searchType=search&amp;paid_fl=n&amp;search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a" onclick="try{s_trackApply(this, 'search', 'generic')}catch(e){};" rel="" target="_blank" title="웹 개발자(JAVA) 신입 모집"><span>웹 개발자(JAVA) 신입 모집</span></a> </h2>
+<div class="toolTipWrap wrap_scrap">
+<a class="icon_scrap_star" data-pattern='{"t_category":"search","t_content":"generic","t_scnid":"","search_uuid":"957154d5-8e99-4584-b0b5-121f5131dc6a","t_ref":"search"}' onclick="Saramin.btnJob('scrap',this,'','list');" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" rec_idx="55686287" scraped="n" style="cursor:pointer" title="스크랩">
+<img alt="스크랩" src="//www.saraminimage.co.kr/common/bul_sri_star.png"/>
+</a>
+<div class="toolTip sri_tooltip_scrap">
+<span class="tail tail_bottom_center"></span>
+<div class="toolTipCont txtCenter">스크랩</div>
+</div>
+</div>
+<div class="job_date">
+<span class="date">~ 12/27(일)</span>
+<button class="sri_btn_xs" onclick="try{quickApplyForm('55686287','','t_category=search\u0026t_content=generic\u0026t_scnid=\u0026search_uuid=957154d5-8e99-4584-b0b5-121f5131dc6a\u0026t_ref=search', 'searchType=search\u0026searchword=Flutter'); return false;} catch (e) {}; return false;" onmousedown="try{n_trackEvent('apply','list','quick_apply');}catch(e){}" title="클릭하면 입사지원할 수 있는 창이 뜹니다."><span class="sri_btn_immediately">입사지원</span></button> </div>
+<div class="job_condition">
+<span><a href="/zf_user/area-recruit/area-list/area/102000/areamode/mcode" target="_blank">경기</a> <a href="/zf_user/area-recruit/area-list/area/102340" target="_blank">안양시 만안구</a></span> <span>신입</span> <span>초대졸↑</span> <span>정규직</span> </div>
+<div class="job_sector">
+<a href="/zf_user/jobs/list/job-category?cat_kewd=118" target="_blank">솔루션</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=123" target="_blank">영상처리</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=183" target="_blank">인터페이스</a>, <a href="/zf_user/jobs/list/job-category?cat_kewd=2247" target="_blank">개발PM</a>, <a href="/zf_user/jobs/list/industry?ind_key=90301" target="_blank">상하수도</a> 외                    <span class="job_day">수정일 26/12/18</span> </div>
+</div>
+<div class="area_corp">
+<strong class="corp_name">
+<a class="track_event data_layer" data-data_layer="recruit_com|com_name" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=Y2xWbjEzQ0RMNEdYMTBNY0lJbkkyZz09" target="_blank">
+                            (주)에코시스텍                        </a>
+</strong>
+<div class="toolTipWrap wrap_interested_corp"><button aria-pressed="false" class="interested_corp" csn="Y2xWbjEzQ0RMNEdYMTBNY0lJbkkyZz09" del_fl="n" first_nudge="off" onclick="try{Saramin.btnJob('favor', this, '', 'list');}catch(e){}" onmouseout="Saramin.favorTooltip(this, 'off');" onmouseover="Saramin.favorTooltip(this, 'on');" title="관심기업 등록" type="button"><span>관심기업 등록</span></button><div class="toolTip"><span class="tail tail_bottom_center"></span><div class="toolTipCont txtCenter">관심기업 등록</div></div></div> <div class="area_btn" value="Y2xWbjEzQ0RMNEdYMTBNY0lJbkkyZz09">
+<div class="area_corp_info">
+<a class="btn_info track_event data_layer company_popup" data-data_layer="recruit_com|com_info" data-track_event="total_search|search_recruit|com_info_btn" href="/zf_user/company-info/view?csn=Y2xWbjEzQ0RMNEdYMTBNY0lJbkkyZz09" target="_blank">
+                                    기업정보
+                                </a>
+<div class="lpop_corp_info area_preview">
+</div>
+</div>
+<button class="btn_recruit track_event" data-csn_encrypt="Y2xWbjEzQ0RMNEdYMTBNY0lJbkkyZz09" data-track_event="total_search|search_recruit|com_recruit_collect_btn" type="button">
+                                공고 모아보기 +
+                            </button>
+</div>
+</div>
+<div class="similar_recruit"></div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+<div class="content_bottom">
+<div class="pagination">
+<span class="page">1</span>
+</div>
+</div>
+</div>
+</section>
+</div>
+</body></html>
