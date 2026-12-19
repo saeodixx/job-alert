@@ -1,0 +1,70 @@
+name: job-alert
+
+on:
+  schedule:
+    - cron: "0,30 23 * * *"   # KST 08:00, 08:30
+    - cron: "0,30 0-13 * * *" # KST 09:00 ~ 22:30
+    - cron: "0 14 * * *"      # KST 23:00
+  workflow_dispatch: {}
+
+concurrency:
+  group: job-alert
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 본 공고 목록 불러오기 (state 브랜치)
+        run: |
+          mkdir -p state
+          if git fetch --depth=1 origin state 2>/dev/null; then
+            git show FETCH_HEAD:state/seen.json > state/seen.json || rm -f state/seen.json
+          fi
+
+      - name: 새 공고 찾고 알리기
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python -m job_alert --state state/seen.json
+
+      - name: 본 공고 목록 저장 (바뀌었을 때만)
+        if: always()
+        run: |
+          [ -f state/seen.json ] || exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp state/seen.json "$RUNNER_TEMP/seen.json"
+          if git fetch --depth=1 origin state 2>/dev/null; then
+            git worktree add --detach "$RUNNER_TEMP/st" FETCH_HEAD
+          else
+            git worktree add --orphan -b state "$RUNNER_TEMP/st"
+          fi
+          cd "$RUNNER_TEMP/st"
+          mkdir -p state && cp "$RUNNER_TEMP/seen.json" state/seen.json
+          git add state/seen.json
+          git diff --cached --quiet || { git commit -qm "state: $(date -u +%FT%TZ)" && git push origin HEAD:state; }
+
+      - name: 한 달에 한 번 main 에 실행 기록 (60일 비활동 시 스케줄 꺼짐 방지)
+        run: |
+          month=$(date -u +%Y-%m)
+          [ "$(cat .github/last-run 2>/dev/null)" = "$month" ] && exit 0
+          echo "$month" > .github/last-run
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/last-run
+          git commit -qm "chore: last run $month"
+          git push origin HEAD:main || echo "main 이 그사이 바뀌어 다음 실행에 다시 시도"

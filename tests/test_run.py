@@ -114,3 +114,12 @@ def test_prunes_old_seen():
     s = State(seeded=set(COMBOS), seen={"saramin:old": "2026-01-01"})
     go(fetcher(new=[]), s)
     assert "saramin:old" not in s.seen
+
+
+def test_large_overflow_split_into_chunks():
+    s = State(seeded=set(COMBOS))
+    n = go(fetcher(new=[job(i) for i in range(55)]), s)
+    digests = [t for t in n.sent if t.startswith("📦")]
+    assert len(n.sent) == 10 + 3 and len(digests) == 3  # 45건 → 20+20+5
+    assert all(len(t) < 4000 for t in n.sent)
+    assert len(s.seen) == 55

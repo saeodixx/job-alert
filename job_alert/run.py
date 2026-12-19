@@ -14,6 +14,7 @@ log = logging.getLogger(__name__)
 CAREERS = ("new", "any")
 CAREER_NAME = {"new": "신입", "any": "경력무관"}
 MAX_SINGLE = 10
+DIGEST_SIZE = 20  # 텔레그램 한 메시지 4096자 제한 안에 들도록
 FAIL_LIMIT = 3
 DELAY_SECONDS = 2.5
 
@@ -70,7 +71,9 @@ def run(fetch_fn: Callable[[str, str], FetchResult], notifier, state: State, tod
         if notifier.send(format_job(category, job)):
             state.seen[job.key] = stamp
     rest = fresh[MAX_SINGLE:]
-    if rest and notifier.send(format_digest(rest)):
-        for _, job in rest:
-            state.seen[job.key] = stamp
+    for start in range(0, len(rest), DIGEST_SIZE):
+        chunk = rest[start:start + DIGEST_SIZE]
+        if notifier.send(format_digest(chunk)):
+            for _, job in chunk:
+                state.seen[job.key] = stamp
     return state

@@ -56,3 +56,10 @@ def test_deadline_fallback():
     assert _clean_deadline("~ 12/22(ȭ)") == "12/22"
     assert _clean_deadline("상시채용") == "상시채용"
     assert _clean_deadline("  오늘마감 ") == "오늘마감"
+
+
+def test_location_cleanup():
+    from job_alert.saramin import _clean_location
+    assert _clean_location("서울전체, 강남구") == "서울 강남구"
+    assert _clean_location("서울전체") == "서울전체"
+    assert _clean_location("경기 성남시 분당구") == "경기 성남시 분당구"

@@ -38,6 +38,11 @@ def _clean_deadline(text: str) -> str:
     return m.group(0) if m else text.strip().lstrip("~").strip()
 
 
+def _clean_location(text: str) -> str:
+    loc = re.sub(r"\s*,\s*", " ", text).strip()
+    return re.sub(r"^(\S+)전체 (?=\S)", r"\1 ", loc)
+
+
 def _text(el) -> str:
     return re.sub(r"\s+", " ", el.get_text(" ", strip=True)).strip() if el else ""
 
@@ -55,7 +60,7 @@ def parse_search(html: str) -> list[Job]:
             id=item["value"].strip(),
             title=(link.get("title") or _text(link)).strip() if link else "",
             company=_text(item.select_one(".corp_name a") or item.select_one(".corp_name")),
-            location=re.sub(r"\s*,\s*", " ", conds[0]),
+            location=_clean_location(conds[0]),
             career=conds[1],
             employment=conds[3],
             deadline=_clean_deadline(_text(item.select_one(".job_date .date"))),
