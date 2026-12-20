@@ -17,7 +17,7 @@ def expand(field, lo, hi):
     return out
 
 
-def test_cron_covers_kst_08_to_23_every_30_min():
+def test_cron_runs_every_30_min_from_kst_0807_to_2237():
     crons = re.findall(r'cron:\s*"([^"]+)"', WF.read_text(encoding="utf-8"))
     kst = set()
     for c in crons:
@@ -26,7 +26,7 @@ def test_cron_covers_kst_08_to_23_every_30_min():
         for h in expand(hour, 0, 23):
             for m in expand(minute, 0, 59):
                 kst.add(((h + 9) % 24, m))
-    want = {(h, m) for h in range(8, 23) for m in (0, 30)} | {(23, 0)}
+    want = {(h, m) for h in range(8, 23) for m in (7, 37)}  # 붐비는 정각을 피한다
     assert kst == want
 
 
