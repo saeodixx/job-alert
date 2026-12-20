@@ -2,9 +2,9 @@ name: job-alert
 
 on:
   schedule:
-    - cron: "0,30 23 * * *"   # KST 08:00, 08:30
-    - cron: "0,30 0-13 * * *" # KST 09:00 ~ 22:30
-    - cron: "0 14 * * *"      # KST 23:00
+    # 정각은 GitHub 예약이 몰려 늦거나 빠지기 쉬워 7분·37분에 돌린다
+    - cron: "7,37 23 * * *"   # KST 08:07, 08:37
+    - cron: "7,37 0-13 * * *" # KST 09:07 ~ 22:37
   workflow_dispatch: {}
 
 concurrency:
