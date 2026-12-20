@@ -120,6 +120,7 @@
   "saramin:55687350": "2026-12-19",
   "saramin:55687743": "2026-12-19",
   "saramin:55688458": "2026-12-19",
+  "saramin:55688763": "2026-12-21",
   "saramin:55689552": "2026-12-19",
   "saramin:55690065": "2026-12-19",
   "saramin:55690434": "2026-12-19",
@@ -174,6 +175,7 @@
   "saramin:55753159": "2026-12-20",
   "saramin:55754343": "2026-12-20",
   "saramin:55755214": "2026-12-20",
+  "saramin:55755339": "2026-12-21",
   "saramin:55755509": "2026-12-19",
   "saramin:55756787": "2026-12-20",
   "saramin:55757257": "2026-12-20",
@@ -2734,6 +2736,32 @@
    "employment": "정규직",
    "deadline": "상시채용",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55557267"
+  },
+  {
+   "key": "saramin:55688763",
+   "found": "2026-12-21 00:37",
+   "new": true,
+   "category": "backend",
+   "title": "[SAAS 소프트웨어] 개발 및 유지보수 담당 신입/경력 [수시채용]",
+   "company": "주식회사타임원",
+   "location": "경기 오산시",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "12/27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55688763"
+  },
+  {
+   "key": "saramin:55755339",
+   "found": "2026-12-21 00:37",
+   "new": true,
+   "category": "backend",
+   "title": "디지털스퀘어 웹(Full stack)개발자 채용 (신입/경력)",
+   "company": "(주)디지털스퀘어",
+   "location": "서울 성동구",
+   "career": "신입·경력",
+   "employment": "계약직",
+   "deadline": "01/03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755339"
   }
  ]
 }
