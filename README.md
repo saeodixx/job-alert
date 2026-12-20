@@ -1,8 +1,19 @@
-# 신입 개발 공고 (Flutter · 백엔드, 서울·경기·인천)
+# 신입 개발 공고 (Flutter · 앱 개발 · 백엔드, 서울·경기·인천)
 
 확인한 날짜: 2026-12-20 (한국 시간) · 최근 7일 동안 찾은 공고
 
 ## 새 공고 50건
+
+### Flutter 0건
+
+없습니다.
+
+### 앱 개발 1건
+
+- [앱 개발] (주)이에스티소프트 - 00기업 IOS 개발 및 기능 추가 / 자바, 앱 / 강남권(상주) / 서울 강남구 · 경력무관 · 정규직·계약직 · 마감 12/23 / 발견 2026-12-20 03:10
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845037
+
+### 백엔드 49건
 
 - [백엔드] (주)드림어스컴퍼니 - 콘텐츠 플랫폼 백엔드 개발(신입) / 서울 강남구 · 신입 · 정규직 · 마감 12/22 / 발견 2026-12-20 12:59
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55648516
@@ -30,8 +41,6 @@
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55642194
 - [백엔드] ㈜비오테크컨설팅 - Web/JQUERY/ DB 신입 및 경력 / 서울 송파구 · 경력무관 · 정규직 · 마감 01/01 / 발견 2026-12-20 10:41
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729943
-- [백엔드] (주)이에스티소프트 - 00기업 IOS 개발 및 기능 추가 / 자바, 앱 / 강남권(상주) / 서울 강남구 · 경력무관 · 정규직·계약직 · 마감 12/23 / 발견 2026-12-20 03:10
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55845037
 - [백엔드] (주)유비즈 - [신입/경력] Smart Factory / Web, C# 솔루션 개발자 및 PM / 경기 용인시 수지구 · 신입·경력 · 정규직 · 마감 채용시 / 발견 2026-12-20 03:10
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855660
 - [백엔드] (주)바카티오 - [바카티오] Software Engineer / 서울 마포구 · 경력무관 · 정규직·산업기능요원 · 마감 채용시 / 발견 2026-12-20 03:10
@@ -109,6 +118,8 @@
 
 이 도구를 켰을 때 이미 올라와 있던 공고입니다.
 
+### Flutter 11건
+
 - [Flutter] (주)스쿨버스 - 클라이언트(flutter) 개발자 신입 채용 / 서울 강서구 · 신입 · 계약직 · 마감 01/14 / 발견 2026-12-19 21:33
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55855807
 - [Flutter] 넛지헬스케어(주) - [캐시워크애즈] iOS개발 채용전환형 인턴 / 서울 강남구 · 신입 · 인턴직 · 마감 12/22 / 발견 2026-12-19 21:33
@@ -131,12 +142,50 @@
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687350
 - [Flutter] 위루트파이낸셜(주) - Android 개발자 (POS·키오스크 결제 앱, 3~7년) / 서울 금천구 · 경력무관 · 정규직 · 마감 01/06 / 발견 2026-12-19 21:33
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55776018
+
+### 앱 개발 11건
+
+- [앱 개발] (주)블루버드 - SW개발 - Android App/Framework(신입) / 서울 강남구 · 신입 · 정규직 · 마감 01/10 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819330
+- [앱 개발] (주)네피리티 - [서울] React·React Native 웹·앱 개발자 계약직/정규직 모집 / 서울 서초구 · 신입·경력 · 정규직·계약직 · 마감 01/15 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55853432
+- [앱 개발] (주)로크미디어 - [로크미디어] AI 기반 앱/웹 풀스텍 개발자 채용 (신입) / 서울 금천구 · 신입 · 정규직·계약직 · 마감 02/01 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55744386
+- [앱 개발] (주)에스아이알소프트 - 웹·앱 개발자 채용 (AI 관심·수익 창출 경험 우대) / 서울 강남구 · 경력무관 · 계약직 · 마감 12/24 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55655648
+- [앱 개발] (주)차트연구소 - [안드로이드 네이티브 앱]서울 마곡지구 3년이하 개발자 모집 / 서울 강서구 · 신입 · 정규직 · 마감 12/31 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717704
+- [앱 개발] (주)차트연구소 - [안드로이드 네이티브 앱]서울 마곡지구 5년이하 개발자 모집 / 서울 강서구 · 신입 · 정규직 · 마감 01/07 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55782149
+- [앱 개발] (주)건강누리 - 크로스플랫폼 앱 개발자 채용[신입] / 서울 영등포구 · 신입 · 정규직 · 마감 12/26 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690434
+- [앱 개발] 지그키 - 모바일 앱 개발자(신입) / 경기 고양시 덕양구 · 신입 · 정규직·계약직 · 마감 01/16 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878623
+- [앱 개발] 넛지헬스케어(주) - [캐시워크애즈] 안드로이드개발 산업기능요원 모집 / 서울 강남구 · 경력무관 · 산업기능요원·현역 · 마감 01/02 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55470983
+- [앱 개발] (주)펀진 - 온디바이스 AI APP / ROS SW개발자 / 서울 성동구 · 경력무관 · 정규직 · 마감 채용시 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55842047
+- [앱 개발] (주)브릿지솔루션 - [브릿지솔루션] 헬스케어 앱 개발자 AOS/IOS 채용 / 서울 금천구 · 신입·경력 · 정규직 · 마감 01/03 / 발견 2026-12-19 21:33
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55479936
+
+### 백엔드 104건
+
+- [백엔드] (주)엘핀 - AI 어플리케이션 개발자 모집 / 서울 강서구 · 신입·경력 · 정규직 · 마감 01/29 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710483
+- [백엔드] ㈜세일코리아넷 - [정규직] 응용프로그램 개발자 신입, 경력자(파워빌더 1년이상) / 서울 영등포구 · 경력무관 · 정규직 · 마감 01/30 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55717099
+- [백엔드] 넛지헬스케어(주) - [킬로] 프론트엔드개발 산업기능요원 / 서울 강남구 · 경력무관 · 산업기능요원·현역 · 마감 01/02 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55474102
+- [백엔드] 넛지헬스케어(주) - [캐시워크애즈] 프론트엔드개발 산업기능요원 모집 / 서울 강남구 · 경력무관 · 산업기능요원·현역 · 마감 01/02 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55470933
+- [백엔드] (주)수산아이앤티 - [코스닥상장사 수산INT] DevOps 개발자 (신입/경력) / 서울 강남구 · 신입·경력 · 정규직 · 마감 오늘마감 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55357067
+- [백엔드] (주)다날핀테크 - [다날핀테크] 블록체인 개발직무 채용 / 서울 경기 경기전체 성남시 성남시 분당구 · 경력무관 · 정규직 · 마감 채용시 / 발견 2026-12-20 13:12
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55794761
 - [백엔드] (주)에코시스텍 - 웹 개발자(JAVA) 신입 모집 / 경기 안양시 만안구 · 신입 · 정규직 · 마감 12/27 / 발견 2026-12-19 21:33
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55686287
 - [백엔드] 이지케어텍(주) - [의료IT1위] 솔루션 풀스택 .NET 개발자 / 서울 중구 · 경력무관 · 정규직·계약직 · 마감 01/12 / 발견 2026-12-19 21:33
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55563926
-- [백엔드] (주)브릿지솔루션 - [브릿지솔루션] 헬스케어 앱 개발자 AOS/IOS 채용 / 서울 금천구 · 신입·경력 · 정규직 · 마감 01/03 / 발견 2026-12-19 21:33
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55479936
 - [백엔드] (주)인메딕 - [㈜인메딕] 모바일 앱(유저/통역사) 백엔드 및 DB 아키텍처 개발 / 서울 마포구 · 경력무관 · 정규직·계약직 · 마감 12/31 / 발견 2026-12-19 21:33
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55687021
 - [백엔드] (주)인메딕 - 주식회사 인메딕 소프트웨어 풀스택 개발자 신입·경력 채용 / 서울 마포구 · 경력무관 · 정규직·계약직 · 마감 12/31 / 발견 2026-12-19 21:33
