@@ -22,7 +22,6 @@ def test_classify_backend():
 
 def test_classify_none():
     assert classify(job(title="JavaScript 프론트엔드 개발자")) is None
-    assert classify(job(title="크로스플랫폼 앱 개발자", tags=("앱개발",))) is None
 
 
 def test_location_filter():
@@ -49,8 +48,9 @@ def test_select_dedup_and_order():
     b2 = job(id="3", title="Spring 개발")
     far = job(id="4", title="Flutter 개발", location="대전 유성구")
     other = job(id="5", title="디자이너")
-    out = select([b1, f1, b1, b2, far, other, f1])
-    assert [(c, j.id) for c, j in out] == [("flutter", "2"), ("backend", "1"), ("backend", "3")]
+    a1 = job(id="6", title="앱 개발자")
+    out = select([b1, f1, b1, b2, far, other, f1, a1])
+    assert [(c, j.id) for c, j in out] == [("flutter", "2"), ("app", "6"), ("backend", "1"), ("backend", "3")]
 
 
 def test_non_dev_titles_are_dropped_even_with_dev_tags():
@@ -94,3 +94,30 @@ def test_titles_open_to_juniors_are_kept():
               "백엔드 개발자 인턴/경력", "주니어 백엔드 개발자 경력 채용", "PL/SQL 개발자", "리더십 있는 백엔드 개발자",
               "신입 개발자 및 PL 모집"]:
         assert classify(job(title=t, tags=("백엔드/서버개발",))) == "backend", t
+
+
+def test_classify_app():
+    # 2026-12-20 '앱 개발자' 검색에 실제로 나온 제목들
+    for t in ["모바일 앱 개발자(신입)", "크로스플랫폼 앱 개발자 채용[신입]", "iOS Developer [산업기능요원]",
+              "SW개발 - Android App/Framework(신입)", "Android developer(신입)", "[캐시워크애즈] iOS개발 채용전환형 인턴",
+              "[안드로이드 네이티브 앱]서울 마곡지구 3년이하 개발자 모집", "[로크미디어] AI 기반 앱/웹 풀스텍 개발자 채용 (신입)",
+              "[서울] React·React Native 웹·앱 개발자 계약직/정규직 모집", "[브릿지솔루션] 헬스케어 앱 개발자 AOS/IOS 채용",
+              "Android Engineer (신입)", "iOS 엔지니어 신입"]:
+        assert classify(job(title=t, tags=("앱개발", "Java", "백엔드/서버개발"))) == "app", t
+    assert classify(job(title="모바일 앱 개발자", tags=("Flutter",))) == "flutter"
+
+
+def test_server_jobs_at_app_companies_stay_backend():
+    for t in ["(주)앱톤 API 플랫폼 개발자 채용 공고", "[㈜인메딕] 모바일 앱(유저/통역사) 백엔드 및 DB 아키텍처 개발",
+              "[숙소예약앱 꿀스테이] 꿀스테이 서버 신입/경력직 개발자 모집",
+              "[신입/경력]모바일 웹 솔루션 유지보수 개발자 정규직 채용"]:
+        assert classify(job(title=t, tags=("Java",))) == "backend", t
+
+
+def test_non_app_dev_titles_are_not_app():
+    for t in ["(주) 미스터 디벨로 UI/UX 디자이너 모집", "[인천 송도] 퍼포먼스 마케터 (AI 기반 모바일 앱 제작·운영)",
+              "[신입/경력] 성형뷰티 앱서비스 운영/관리", "프론트엔드 개발자 신입 채용", "Windows개발자 (신입)",
+              "모바일 카메라 화질튜닝 엔지니어 채용(신입/경력)", "Android·Linux BSP 개발자 채용 (신입)",
+              "BIOS 개발자", "WhatsApp 상담 시스템 개발자"]:
+        assert classify(job(title=t, tags=("앱개발", "Android"))) is None, t
+    assert classify(job(title="앱 개발자 경력 채용", tags=("앱개발",))) is None

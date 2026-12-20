@@ -16,7 +16,7 @@ from .page import render
 from .run import FetchResult, run
 from .state import load_state, save_state
 
-KEYWORDS = ["Flutter", "플러터", "백엔드", "Spring", "서버 개발"]
+KEYWORDS = ["Flutter", "플러터", "백엔드", "Spring", "서버 개발", "앱 개발자", "모바일 개발자"]
 KST = timezone(timedelta(hours=9))
 
 

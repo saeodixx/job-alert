@@ -2,9 +2,10 @@
 from datetime import date
 
 from .models import Job
+from .rules import ORDER
 from .state import KEEP_LISTED_DAYS, State
 
-NAME = {"flutter": "Flutter", "backend": "백엔드"}
+NAME = {"flutter": "Flutter", "app": "앱 개발", "backend": "백엔드"}
 
 
 def entry(category: str, job: Job, found: str, new: bool) -> dict:
@@ -22,15 +23,21 @@ def _line(e: dict) -> str:
 
 
 def _section(entries: list[dict], empty: str) -> str:
-    ordered = sorted(entries, key=lambda e: e["category"] != "flutter")
-    ordered.sort(key=lambda e: e["found"], reverse=True)  # 안정 정렬: 같은 시각이면 Flutter 먼저
-    return "\n".join(_line(e) for e in ordered) or empty
+    """분류별로 묶고, 묶음 안에서는 최신순."""
+    if not entries:
+        return empty
+    parts = []
+    for category in ORDER:
+        group = sorted((e for e in entries if e["category"] == category),
+                       key=lambda e: e["found"], reverse=True)
+        parts += [f"### {NAME[category]} {len(group)}건", "\n".join(_line(e) for e in group) or "없습니다."]
+    return "\n\n".join(parts)
 
 
 def render(state: State, today: date) -> str:
     new = [e for e in state.listed if e["new"]]
     old = [e for e in state.listed if not e["new"]]
-    parts = ["# 신입 개발 공고 (Flutter · 백엔드, 서울·경기·인천)",
+    parts = ["# 신입 개발 공고 (Flutter · 앱 개발 · 백엔드, 서울·경기·인천)",
              f"확인한 날짜: {today.isoformat()} (한국 시간) · 최근 {KEEP_LISTED_DAYS}일 동안 찾은 공고"]
     if state.warned:
         names = sorted({combo.split("|")[1] for combo in state.warned})

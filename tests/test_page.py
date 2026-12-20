@@ -100,3 +100,19 @@ def test_listed_survives_save_and_load(tmp_path):
     go(s, [job(1)])
     save_state(s, tmp_path / "s.json")
     assert render(load_state(tmp_path / "s.json"), TODAY) == render(s, TODAY)
+
+
+def test_jobs_are_grouped_by_category_with_counts():
+    s = State(seeded=set(COMBOS))
+    go(s, [job(1, "백엔드 개발자"), job(2, "백엔드 개발자"), job(3, "iOS 앱 개발자"), job(4)])
+    new = render(s, TODAY).split("## 처음부터 있던 공고")[0]
+    heads = [line for line in new.splitlines() if line.startswith("### ")]
+    assert heads == ["### Flutter 1건", "### 앱 개발 1건", "### 백엔드 2건"]
+    assert new.index("rec_idx=4") < new.index("rec_idx=3") < new.index("rec_idx=1")
+
+
+def test_empty_group_is_shown_as_zero():
+    s = State(seeded=set(COMBOS))
+    go(s, [job(1, "백엔드 개발자")])
+    new = render(s, TODAY).split("## 처음부터 있던 공고")[0]
+    assert "### Flutter 0건\n\n없습니다." in new

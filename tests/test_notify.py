@@ -47,3 +47,7 @@ def test_telegram_send_plain_text():
 
 def test_telegram_send_failure():
     assert Telegram("T", "1", FakeSession(ok=False)).send("x") is False
+
+
+def test_format_app_label():
+    assert format_job("app", JOB).startswith("🟨 [앱 개발]")

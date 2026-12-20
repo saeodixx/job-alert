@@ -133,3 +133,23 @@ def test_already_listed_non_dev_jobs_are_removed():
         {**base, "key": "c", "category": "flutter", "title": "각 분야 채용"}])
     run(lambda k, c: FetchResult(empty=True), None, state, date(2026, 12, 20), ["Flutter"])
     assert [e["key"] for e in state.listed] == ["b", "c"]
+
+
+def test_already_listed_app_jobs_move_to_app_group():
+    base = {"new": True, "found": "2026-12-19 10:00"}
+    state = State(listed=[
+        {**base, "key": "a", "category": "backend", "title": "안드로이드 앱 개발자"},
+        {**base, "key": "b", "category": "backend", "title": "앱 서버 개발자"},
+        {**base, "key": "c", "category": "flutter", "title": "모바일 앱 개발자"}])
+    run(lambda k, c: FetchResult(empty=True), None, state, date(2026, 12, 20), ["Flutter"])
+    assert [e["category"] for e in state.listed] == ["app", "backend", "flutter"]
+
+
+def test_new_keyword_lists_jobs_seen_before_but_never_listed():
+    # 예전 검색에서 '해당 없음'이라 기록만 된 앱 공고도 새 검색어를 켜면 목록에 나온다
+    s = State(seen={"saramin:1": "2026-12-19", "saramin:2": "2026-12-19"},
+              listed=[{"key": "saramin:2", "found": "2026-12-19 10:00", "new": True,
+                       "category": "app", "title": "앱 개발자"}])
+    n = go(fetcher(new=[job(1, "iOS 개발자"), job(2, "앱 개발자")], empty=True), s)
+    assert n.sent == []
+    assert [(e["key"], e["new"]) for e in s.listed] == [("saramin:2", True), ("saramin:1", False)]

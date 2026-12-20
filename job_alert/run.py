@@ -7,7 +7,7 @@ from typing import Callable
 from .models import Job
 from .notify import format_digest, format_job
 from .page import entry
-from .rules import keep_listed, select
+from .rules import keep_listed, listed_category, select
 from .state import State, prune
 
 log = logging.getLogger(__name__)
@@ -33,7 +33,8 @@ def _combo(keyword: str, career: str) -> str:
 def run(fetch_fn: Callable[[str, str], FetchResult], notifier, state: State, today: date,
         keywords: list[str], sleep=None, found_at: str | None = None) -> State:
     prune(state, today)
-    state.listed = [e for e in state.listed if keep_listed(e)]
+    state.listed = [{**e, "category": listed_category(e)} for e in state.listed if keep_listed(e)]
+    listed_keys = {e["key"] for e in state.listed}
     stamp = today.isoformat()
     found = found_at or stamp
     candidates: list[Job] = []
@@ -65,7 +66,7 @@ def run(fetch_fn: Callable[[str, str], FetchResult], notifier, state: State, tod
 
         if combo not in state.seeded:  # 처음 보는 조합: 알리지 않고 기록만
             for job in result.jobs:
-                if job.key not in state.seen:
+                if job.key not in listed_keys:
                     first_seen.append(job)
                 state.seen.setdefault(job.key, stamp)
             state.seeded.add(combo)

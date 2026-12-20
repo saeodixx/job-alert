@@ -4,7 +4,7 @@ import logging
 from .models import Job
 
 log = logging.getLogger(__name__)
-LABEL = {"flutter": "🟦 [Flutter]", "backend": "🟩 [백엔드]"}
+LABEL = {"flutter": "🟦 [Flutter]", "app": "🟨 [앱 개발]", "backend": "🟩 [백엔드]"}
 SITE_NAME = {"saramin": "사람인"}
 
 
