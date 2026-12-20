@@ -6,14 +6,35 @@ from .models import Job
 REGIONS = ("서울", "경기", "인천")
 FLUTTER = re.compile(r"flutter|플러터", re.I)
 BACKEND = re.compile(r"백엔드|backend|back-end|서버|server|spring|kotlin|java(?!script)|node", re.I)
+# 태그는 회사가 넉넉히 달아 믿기 어렵다. 제목에도 개발직이라는 말이 있어야 한다.
+DEV_TITLE = re.compile(
+    r"(?<!사업)(?<!사업 )개발|개발자|프로그래머|프로덕트 엔지니어|백엔드|풀스택|소프트웨어|플러터|자바|스프링"
+    r"|(?<!business )develop|programmer|back-?end|full[\s-]?stack|software|product engineer"
+    r"|flutter|java|spring|kotlin|node\.?js|\bjsp\b|jquery|react|python|php|\.net\b|c#", re.I)
+# 개발 단어가 들어 있어도 개발직이 아닌 제목. 반도체 Back-End 는 후공정 생산직이다.
+NON_DEV_TITLE = re.compile(
+    r"비개발|teacher|교사|강사"
+    r"|back-?end\s*반도체|반도체\s*back-?end", re.I)
+NON_DEV_TAG = re.compile(r"생산직|기계조작")
 OK_CAREER = ("신입", "경력무관")
+
+
+def is_dev_title(title: str) -> bool:
+    return bool(DEV_TITLE.search(title)) and not NON_DEV_TITLE.search(title)
+
+
+def keep_listed(entry: dict) -> bool:
+    """이미 적어 둔 공고에도 지금 규칙을 적용한다 (태그는 저장하지 않아 제목만 본다)."""
+    return entry["category"] == "flutter" or is_dev_title(entry["title"])
 
 
 def classify(job: Job) -> str | None:
     text = " ".join((job.title, *job.tags))
+    if NON_DEV_TITLE.search(job.title) or any(NON_DEV_TAG.search(t) for t in job.tags):
+        return None
     if FLUTTER.search(text):
         return "flutter"
-    if BACKEND.search(text):
+    if BACKEND.search(text) and is_dev_title(job.title):
         return "backend"
     return None
 

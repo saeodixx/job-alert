@@ -123,3 +123,13 @@ def test_large_overflow_split_into_chunks():
     assert len(n.sent) == 10 + 3 and len(digests) == 3  # 45건 → 20+20+5
     assert all(len(t) < 4000 for t in n.sent)
     assert len(s.seen) == 55
+
+
+def test_already_listed_non_dev_jobs_are_removed():
+    base = {"new": True, "found": "2026-12-19 10:00"}
+    state = State(listed=[
+        {**base, "key": "a", "category": "backend", "title": "일반직 신입사원 채용"},
+        {**base, "key": "b", "category": "backend", "title": "백엔드 개발자"},
+        {**base, "key": "c", "category": "flutter", "title": "각 분야 채용"}])
+    run(lambda k, c: FetchResult(empty=True), None, state, date(2026, 12, 20), ["Flutter"])
+    assert [e["key"] for e in state.listed] == ["b", "c"]

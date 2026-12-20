@@ -7,7 +7,7 @@ from typing import Callable
 from .models import Job
 from .notify import format_digest, format_job
 from .page import entry
-from .rules import select
+from .rules import keep_listed, select
 from .state import State, prune
 
 log = logging.getLogger(__name__)
@@ -33,6 +33,7 @@ def _combo(keyword: str, career: str) -> str:
 def run(fetch_fn: Callable[[str, str], FetchResult], notifier, state: State, today: date,
         keywords: list[str], sleep=None, found_at: str | None = None) -> State:
     prune(state, today)
+    state.listed = [e for e in state.listed if keep_listed(e)]
     stamp = today.isoformat()
     found = found_at or stamp
     candidates: list[Job] = []
