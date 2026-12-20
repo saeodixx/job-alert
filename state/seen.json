@@ -61,6 +61,7 @@
   "saramin:55636599": "2026-12-20",
   "saramin:55640447": "2026-12-19",
   "saramin:55641236": "2026-12-19",
+  "saramin:55642194": "2026-12-20",
   "saramin:55642952": "2026-12-20",
   "saramin:55646083": "2026-12-19",
   "saramin:55648144": "2026-12-20",
@@ -104,6 +105,7 @@
   "saramin:55726994": "2026-12-20",
   "saramin:55726998": "2026-12-20",
   "saramin:55728202": "2026-12-20",
+  "saramin:55729943": "2026-12-20",
   "saramin:55732147": "2026-12-19",
   "saramin:55732893": "2026-12-20",
   "saramin:55741631": "2026-12-20",
@@ -197,7 +199,8 @@
   "saramin:55881109": "2026-12-20",
   "saramin:55881467": "2026-12-19",
   "saramin:55881800": "2026-12-19",
-  "saramin:55885772": "2026-12-20"
+  "saramin:55885772": "2026-12-20",
+  "saramin:55886795": "2026-12-20"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -2579,6 +2582,45 @@
    "employment": "정규직",
    "deadline": "01/01",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55732893"
+  },
+  {
+   "key": "saramin:55886795",
+   "found": "2026-12-20 10:41",
+   "new": true,
+   "category": "backend",
+   "title": "[신입] 프론트엔드·백엔드 웹 개발자 채용",
+   "company": "(주)별소프트",
+   "location": "서울 성동구",
+   "career": "신입",
+   "employment": "정규직",
+   "deadline": "01/18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55886795"
+  },
+  {
+   "key": "saramin:55642194",
+   "found": "2026-12-20 10:41",
+   "new": true,
+   "category": "backend",
+   "title": "풀스택 개발자 채용",
+   "company": "몸헬스케어코퍼레이션(주)",
+   "location": "경기 성남시 수정구",
+   "career": "경력무관",
+   "employment": "계약직",
+   "deadline": "12/31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55642194"
+  },
+  {
+   "key": "saramin:55729943",
+   "found": "2026-12-20 10:41",
+   "new": true,
+   "category": "backend",
+   "title": "Web/JQUERY/ DB 신입 및 경력",
+   "company": "㈜비오테크컨설팅",
+   "location": "서울 송파구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55729943"
   }
  ]
 }
