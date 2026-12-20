@@ -16,6 +16,9 @@ NON_DEV_TITLE = re.compile(
     r"비개발|teacher|교사|강사"
     r"|back-?end\s*반도체|반도체\s*back-?end", re.I)
 NON_DEV_TAG = re.compile(r"생산직|기계조작")
+# 사람인에는 신입·경력무관으로 등록됐어도 제목이 경력직이면 뺀다. 신입도 뽑는다고 적혀 있으면 남긴다.
+JUNIOR_TITLE = re.compile(r"신입|무관|인턴|주니어|junior|intern(?!ation)", re.I)
+SENIOR_TITLE = re.compile(r"경력(?!\s*자?\s*우대)|리더(?!십)|(?<![A-Za-z])PL(?![A-Za-z/])")
 OK_CAREER = ("신입", "경력무관")
 
 
@@ -23,14 +26,19 @@ def is_dev_title(title: str) -> bool:
     return bool(DEV_TITLE.search(title)) and not NON_DEV_TITLE.search(title)
 
 
+def is_senior_title(title: str) -> bool:
+    return bool(SENIOR_TITLE.search(title)) and not JUNIOR_TITLE.search(title)
+
+
 def keep_listed(entry: dict) -> bool:
     """이미 적어 둔 공고에도 지금 규칙을 적용한다 (태그는 저장하지 않아 제목만 본다)."""
-    return entry["category"] == "flutter" or is_dev_title(entry["title"])
+    title = entry["title"]
+    return not is_senior_title(title) and (entry["category"] == "flutter" or is_dev_title(title))
 
 
 def classify(job: Job) -> str | None:
     text = " ".join((job.title, *job.tags))
-    if NON_DEV_TITLE.search(job.title) or any(NON_DEV_TAG.search(t) for t in job.tags):
+    if is_senior_title(job.title) or NON_DEV_TITLE.search(job.title) or any(NON_DEV_TAG.search(t) for t in job.tags):
         return None
     if FLUTTER.search(text):
         return "flutter"

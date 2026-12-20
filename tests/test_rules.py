@@ -1,5 +1,5 @@
 from job_alert.models import Job
-from job_alert.rules import classify, passes_filters, select
+from job_alert.rules import classify, keep_listed, passes_filters, select
 
 
 def job(id="1", title="개발자", tags=(), location="서울 강남구", career="신입", employment="정규직"):
@@ -70,7 +70,7 @@ def test_non_dev_titles_are_dropped_even_with_dev_tags():
 def test_dev_titles_are_kept():
     for t in ["웹 개발자 인턴 채용", "소프트웨어 엔지니어 (신입/경력)", "[포토위젯] Product Engineer 인턴",
               "웹 프로그래머 신입", "스마일소스 AI 자동화 풀스택 엔지니어", "Web/JQUERY/ DB 신입 및 경력",
-              "[JAVA SI 서울] HR 인사시스템 구축 PL", "정보보안 솔루션 개발 및 기술지원 채용",
+              "정보보안 솔루션 개발 및 기술지원 채용",
               "Junior Business Development(2Y) / Backend Engineer", "Web Development 인턴",
               "[에임시스템] 공항사업 개발자 및 사업관리/QA 채용(신입/경력)",
               "함께 할 프로덕트 엔지니어·디자이너를 찾습니다 (인턴 6개월)",
@@ -78,3 +78,19 @@ def test_dev_titles_are_kept():
         assert classify(job(title=t, tags=("백엔드/서버개발",))) == "backend", t
     # Flutter 태그가 있으면 제목이 두루뭉술해도 남긴다 (1순위라 놓치지 않게)
     assert classify(job(title="서울/하남 사업장 각 분야 채용", tags=("Flutter",))) == "flutter"
+
+
+def test_experienced_only_titles_are_dropped():
+    # 사람인에는 신입·경력무관으로 등록됐지만 제목은 경력직인 공고
+    for t in ["AWS / Snowflake 데이터 엔지니어 경력 개발자 구인", "[서울 광진구] 공공기관 웹개발 개발자 모집(경력)",
+              "(주)리메이크아임에서 백엔드 리더를 찾고 있어요", "[JAVA SI 서울] HR 인사시스템 구축 PL (4)",
+              "Flutter 개발자 경력 채용"]:
+        assert classify(job(title=t, tags=("백엔드/서버개발",))) is None, t
+        assert not keep_listed({"category": "flutter", "title": t}), t
+
+
+def test_titles_open_to_juniors_are_kept():
+    for t in ["백엔드 개발자 채용 (신입/경력)", "블록체인 개발자 (노드·월렛 운영) 경력무관", "웹 개발자 (경력 우대)",
+              "백엔드 개발자 인턴/경력", "주니어 백엔드 개발자 경력 채용", "PL/SQL 개발자", "리더십 있는 백엔드 개발자",
+              "신입 개발자 및 PL 모집"]:
+        assert classify(job(title=t, tags=("백엔드/서버개발",))) == "backend", t
