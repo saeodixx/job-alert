@@ -134,6 +134,7 @@
   "saramin:55692552": "2026-12-20",
   "saramin:55693764": "2026-12-19",
   "saramin:55697862": "2026-12-20",
+  "saramin:55699133": "2026-12-21",
   "saramin:55703317": "2026-12-20",
   "saramin:55707547": "2026-12-19",
   "saramin:55707911": "2026-12-19",
@@ -302,10 +303,13 @@
   "saramin:55881800": "2026-12-19",
   "saramin:55885772": "2026-12-20",
   "saramin:55886795": "2026-12-20",
+  "saramin:55887608": "2026-12-21",
+  "saramin:55888040": "2026-12-21",
   "saramin:55888418": "2026-12-21",
   "saramin:55888903": "2026-12-21",
   "saramin:55889240": "2026-12-21",
-  "saramin:55889330": "2026-12-21"
+  "saramin:55889330": "2026-12-21",
+  "saramin:55893058": "2026-12-21"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -2860,6 +2864,58 @@
    "employment": "정규직",
    "deadline": "채용시",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888903"
+  },
+  {
+   "key": "saramin:55888040",
+   "found": "2026-12-21 13:59",
+   "new": true,
+   "category": "backend",
+   "title": "(주)인잡핏 백엔드·플랫폼 운영 담당자 채용",
+   "company": "(주)인잡핏",
+   "location": "서울 마포구",
+   "career": "신입·경력",
+   "employment": "정규직·계약직",
+   "deadline": "01/20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888040"
+  },
+  {
+   "key": "saramin:55893058",
+   "found": "2026-12-21 13:59",
+   "new": true,
+   "category": "backend",
+   "title": "(주)윕스 프론트엔드/백엔드 개발자 모집(신입,경력)",
+   "company": "(주)윕스",
+   "location": "서울 마포구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/03",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55893058"
+  },
+  {
+   "key": "saramin:55887608",
+   "found": "2026-12-21 13:59",
+   "new": true,
+   "category": "backend",
+   "title": "스타트기업 Databricks 개발 사원,주임급 구함(굿커리어)",
+   "company": "굿커리어",
+   "location": "서울 강남구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/04",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55887608"
+  },
+  {
+   "key": "saramin:55699133",
+   "found": "2026-12-21 13:59",
+   "new": true,
+   "category": "backend",
+   "title": "[전문연구요원] 로봇 웹 관제 플랫폼 개발자 모집(nodejs)",
+   "company": "(주)랩투마켓",
+   "location": "경기 고양시 덕양구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "12/29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699133"
   }
  ]
 }
