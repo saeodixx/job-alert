@@ -317,10 +317,12 @@
   "saramin:55895463": "2026-12-22",
   "saramin:55895739": "2026-12-21",
   "saramin:55896235": "2026-12-21",
+  "saramin:55896568": "2026-12-22",
   "saramin:55897308": "2026-12-21",
   "saramin:55901016": "2026-12-22",
   "saramin:55903012": "2026-12-22",
-  "saramin:55903022": "2026-12-22"
+  "saramin:55903022": "2026-12-22",
+  "saramin:55904412": "2026-12-22"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -338,9 +340,7 @@
   "saramin|플러터|any",
   "saramin|플러터|new"
  ],
- "failures": {
-  "saramin|Flutter|new": 1
- },
+ "failures": {},
  "warned": [],
  "listed": [
   {
@@ -3072,6 +3072,32 @@
    "employment": "정규직",
    "deadline": "상시채용",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901016"
+  },
+  {
+   "key": "saramin:55904412",
+   "found": "2026-12-22 15:17",
+   "new": true,
+   "category": "backend",
+   "title": "ML Backend Engineer",
+   "company": "토스뱅크(주)",
+   "location": "서울 강남구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "12/27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55904412"
+  },
+  {
+   "key": "saramin:55896568",
+   "found": "2026-12-22 15:17",
+   "new": true,
+   "category": "backend",
+   "title": "기술연구소 AI 개발자·Backend 개발자 채용",
+   "company": "(주)에이쓰리시큐리티",
+   "location": "서울 영등포구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896568"
   }
  ]
 }
