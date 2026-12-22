@@ -317,7 +317,10 @@
   "saramin:55895463": "2026-12-22",
   "saramin:55895739": "2026-12-21",
   "saramin:55896235": "2026-12-21",
-  "saramin:55897308": "2026-12-21"
+  "saramin:55897308": "2026-12-21",
+  "saramin:55901016": "2026-12-22",
+  "saramin:55903012": "2026-12-22",
+  "saramin:55903022": "2026-12-22"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -335,7 +338,9 @@
   "saramin|플러터|any",
   "saramin|플러터|new"
  ],
- "failures": {},
+ "failures": {
+  "saramin|Flutter|new": 1
+ },
  "warned": [],
  "listed": [
   {
@@ -3028,6 +3033,45 @@
    "employment": "정규직",
    "deadline": "12/25",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55392591"
+  },
+  {
+   "key": "saramin:55903022",
+   "found": "2026-12-22 12:50",
+   "new": true,
+   "category": "backend",
+   "title": "(주)본레이크와 함께할 AI 개발자를 찾고 있어요",
+   "company": "(주)본레이크",
+   "location": "서울 노원구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "02/20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903022"
+  },
+  {
+   "key": "saramin:55903012",
+   "found": "2026-12-22 12:50",
+   "new": true,
+   "category": "backend",
+   "title": "(주)본레이크와 함께할 시스템 소프트웨어 엔지니어를 찾고 있어요",
+   "company": "(주)본레이크",
+   "location": "서울 노원구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "02/20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55903012"
+  },
+  {
+   "key": "saramin:55901016",
+   "found": "2026-12-22 12:50",
+   "new": true,
+   "category": "backend",
+   "title": "[스탠다즈앤드컴퍼니즈] 플랫폼 개발자 채용 (신입·경력)",
+   "company": "(주)스탠다즈앤드컴퍼니즈",
+   "location": "서울 금천구 동작구 양천구 영등포구 경기 경기전체 과천시 광명시 부천시 수원시",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "상시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55901016"
   }
  ]
 }
