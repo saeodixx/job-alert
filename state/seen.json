@@ -310,6 +310,7 @@
   "saramin:55888903": "2026-12-21",
   "saramin:55889240": "2026-12-21",
   "saramin:55889330": "2026-12-21",
+  "saramin:55892246": "2026-12-23",
   "saramin:55893058": "2026-12-21",
   "saramin:55893368": "2026-12-22",
   "saramin:55893587": "2026-12-21",
@@ -3154,6 +3155,19 @@
    "employment": "정규직·계약직",
    "deadline": "상시채용",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912658"
+  },
+  {
+   "key": "saramin:55892246",
+   "found": "2026-12-23 14:38",
+   "new": true,
+   "category": "backend",
+   "title": "웹 기반 UI 개발자 (신입/경력)",
+   "company": "(주)시큐브",
+   "location": "서울 구로구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892246"
   }
  ]
 }
