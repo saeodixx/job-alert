@@ -314,15 +314,19 @@
   "saramin:55893368": "2026-12-22",
   "saramin:55893587": "2026-12-21",
   "saramin:55894201": "2026-12-21",
+  "saramin:55894322": "2026-12-23",
   "saramin:55895463": "2026-12-22",
   "saramin:55895739": "2026-12-21",
   "saramin:55896235": "2026-12-21",
   "saramin:55896568": "2026-12-22",
   "saramin:55897308": "2026-12-21",
   "saramin:55901016": "2026-12-22",
+  "saramin:55902726": "2026-12-23",
   "saramin:55903012": "2026-12-22",
   "saramin:55903022": "2026-12-22",
-  "saramin:55904412": "2026-12-22"
+  "saramin:55904412": "2026-12-22",
+  "saramin:55907105": "2026-12-23",
+  "saramin:55912658": "2026-12-23"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -3098,6 +3102,58 @@
    "employment": "정규직",
    "deadline": "01/20",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896568"
+  },
+  {
+   "key": "saramin:55894322",
+   "found": "2026-12-23 12:15",
+   "new": true,
+   "category": "backend",
+   "title": "(주)케이사인에서 백앤드 개발자를 찾고 있어요",
+   "company": "(주)케이사인",
+   "location": "경기 과천시",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/22",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894322"
+  },
+  {
+   "key": "saramin:55902726",
+   "found": "2026-12-23 12:15",
+   "new": true,
+   "category": "backend",
+   "title": "(주)에이치투넷 소프트웨어 신규 개발자 채용 공고",
+   "company": "(주)에이치투넷",
+   "location": "경기 고양시 덕양구",
+   "career": "신입",
+   "employment": "정규직",
+   "deadline": "01/21",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902726"
+  },
+  {
+   "key": "saramin:55907105",
+   "found": "2026-12-23 12:15",
+   "new": true,
+   "category": "backend",
+   "title": "스마트 팩토리 AMMR 관제 시스템(FMS/MCS) 개발자 채용",
+   "company": "(주)에이아이매틱스",
+   "location": "경기 성남시 분당구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/18",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907105"
+  },
+  {
+   "key": "saramin:55912658",
+   "found": "2026-12-23 12:15",
+   "new": true,
+   "category": "backend",
+   "title": "[SMM] 스마트사업부 컨버터 HW 개발자 (계약직) 채용",
+   "company": "(주)에스더블유엠",
+   "location": "인천 서해구",
+   "career": "경력무관",
+   "employment": "정규직·계약직",
+   "deadline": "상시채용",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912658"
   }
  ]
 }
