@@ -35,6 +35,7 @@
   "saramin:55470983": "2026-12-20",
   "saramin:55470999": "2026-12-19",
   "saramin:55471028": "2026-12-19",
+  "saramin:55471297": "2026-12-23",
   "saramin:55471790": "2026-12-19",
   "saramin:55473412": "2026-12-20",
   "saramin:55474102": "2026-12-20",
@@ -164,6 +165,7 @@
   "saramin:55731202": "2026-12-20",
   "saramin:55732147": "2026-12-19",
   "saramin:55732893": "2026-12-20",
+  "saramin:55739439": "2026-12-23",
   "saramin:55741631": "2026-12-20",
   "saramin:55741842": "2026-12-19",
   "saramin:55743017": "2026-12-19",
@@ -327,7 +329,11 @@
   "saramin:55903022": "2026-12-22",
   "saramin:55904412": "2026-12-22",
   "saramin:55907105": "2026-12-23",
-  "saramin:55912658": "2026-12-23"
+  "saramin:55912658": "2026-12-23",
+  "saramin:55914865": "2026-12-23",
+  "saramin:55918385": "2026-12-23",
+  "saramin:55918845": "2026-12-23",
+  "saramin:55918954": "2026-12-23"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -3168,6 +3174,84 @@
    "employment": "정규직",
    "deadline": "01/10",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892246"
+  },
+  {
+   "key": "saramin:55914865",
+   "found": "2026-12-23 22:28",
+   "new": true,
+   "category": "flutter",
+   "title": "(주)드림텍 2027년 1분기 상시 채용",
+   "company": "(주)드림텍",
+   "location": "경기 성남시 분당구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/05",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914865"
+  },
+  {
+   "key": "saramin:55739439",
+   "found": "2026-12-23 22:28",
+   "new": true,
+   "category": "app",
+   "title": "(주)백산이엔지 AI 바이브코딩 개발자(웹/앱·FDE) 신입/경력",
+   "company": "(주)백산이엔지",
+   "location": "경기 화성시 동탄구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "02/01",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739439"
+  },
+  {
+   "key": "saramin:55918954",
+   "found": "2026-12-23 22:28",
+   "new": true,
+   "category": "backend",
+   "title": "서울이동통신(주) Java 백엔드 개발자 채용 공고",
+   "company": "서울이동통신(주)",
+   "location": "서울 강남구",
+   "career": "경력무관",
+   "employment": "계약직",
+   "deadline": "01/22",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918954"
+  },
+  {
+   "key": "saramin:55918385",
+   "found": "2026-12-23 22:28",
+   "new": true,
+   "category": "backend",
+   "title": "풀스택 개발자 채용 (신입/경력 · AI 실무 교육 지원)",
+   "company": "주식회사 애드스퀘어",
+   "location": "경기 화성시 동탄구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/22",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918385"
+  },
+  {
+   "key": "saramin:55471297",
+   "found": "2026-12-23 22:28",
+   "new": true,
+   "category": "backend",
+   "title": "개발자모집(C#, SQL, JAVA, Spring, WEB)",
+   "company": "비에스엔씨(주)",
+   "location": "인천 서해구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/02",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471297"
+  },
+  {
+   "key": "saramin:55918845",
+   "found": "2026-12-23 22:28",
+   "new": true,
+   "category": "backend",
+   "title": "[인턴] Web 개발자 (스마트팩토리, AI 솔루션)",
+   "company": "(주)세인티",
+   "location": "서울 강서구",
+   "career": "경력무관",
+   "employment": "계약직",
+   "deadline": "01/31",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918845"
   }
  ]
 }
