@@ -353,7 +353,22 @@
   "saramin|플러터|any",
   "saramin|플러터|new"
  ],
- "failures": {},
+ "failures": {
+  "saramin|Flutter|any": 1,
+  "saramin|Flutter|new": 1,
+  "saramin|Spring|any": 1,
+  "saramin|Spring|new": 1,
+  "saramin|모바일 개발자|any": 1,
+  "saramin|모바일 개발자|new": 1,
+  "saramin|백엔드|any": 1,
+  "saramin|백엔드|new": 1,
+  "saramin|서버 개발|any": 1,
+  "saramin|서버 개발|new": 1,
+  "saramin|앱 개발자|any": 1,
+  "saramin|앱 개발자|new": 1,
+  "saramin|플러터|any": 1,
+  "saramin|플러터|new": 1
+ },
  "warned": [],
  "listed": [
   {
