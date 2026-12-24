@@ -335,7 +335,12 @@
   "saramin:55918019": "2026-12-24",
   "saramin:55918385": "2026-12-23",
   "saramin:55918845": "2026-12-23",
-  "saramin:55918954": "2026-12-23"
+  "saramin:55918954": "2026-12-23",
+  "saramin:55921771": "2026-12-24",
+  "saramin:55921790": "2026-12-24",
+  "saramin:55923032": "2026-12-24",
+  "saramin:55925433": "2026-12-24",
+  "saramin:55925811": "2026-12-24"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -353,22 +358,7 @@
   "saramin|플러터|any",
   "saramin|플러터|new"
  ],
- "failures": {
-  "saramin|Flutter|any": 2,
-  "saramin|Flutter|new": 2,
-  "saramin|Spring|any": 2,
-  "saramin|Spring|new": 2,
-  "saramin|모바일 개발자|any": 2,
-  "saramin|모바일 개발자|new": 2,
-  "saramin|백엔드|any": 2,
-  "saramin|백엔드|new": 2,
-  "saramin|서버 개발|any": 2,
-  "saramin|서버 개발|new": 2,
-  "saramin|앱 개발자|any": 2,
-  "saramin|앱 개발자|new": 2,
-  "saramin|플러터|any": 2,
-  "saramin|플러터|new": 2
- },
+ "failures": {},
  "warned": [],
  "listed": [
   {
@@ -3295,6 +3285,71 @@
    "employment": "정규직",
    "deadline": "12/30",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706976"
+  },
+  {
+   "key": "saramin:55925811",
+   "found": "2026-12-24 22:37",
+   "new": true,
+   "category": "backend",
+   "title": "실력은 성장 중이어도 좋습니다. 책임감 있는 개발자를 찾습니다",
+   "company": "(주)에이브릭스",
+   "location": "서울 금천구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55925811"
+  },
+  {
+   "key": "saramin:55921790",
+   "found": "2026-12-24 22:37",
+   "new": true,
+   "category": "backend",
+   "title": "개발, 보안솔루션 기술지원, 보안솔루션 영업, 회계관리 부문별 채용",
+   "company": "(주)시큐브",
+   "location": "서울 구로구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921790"
+  },
+  {
+   "key": "saramin:55925433",
+   "found": "2026-12-24 22:37",
+   "new": true,
+   "category": "backend",
+   "title": "[AI Work Agent 플로우] 엔터프라이즈 개발자",
+   "company": "마드라스체크(주)",
+   "location": "서울 영등포구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "02/22",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55925433"
+  },
+  {
+   "key": "saramin:55923032",
+   "found": "2026-12-24 22:37",
+   "new": true,
+   "category": "backend",
+   "title": "글로우업리즈(주) 소프트 엔지니어 (풀스택) 채용합니다.",
+   "company": "글로우업리즈(주)",
+   "location": "서울 성동구",
+   "career": "경력무관",
+   "employment": "정규직·계약직",
+   "deadline": "01/23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55923032"
+  },
+  {
+   "key": "saramin:55921771",
+   "found": "2026-12-24 22:37",
+   "new": true,
+   "category": "backend",
+   "title": "기술연구소 SW개발자 채용 (JAVA/C#/.NET)(신입/경력)",
+   "company": "(주)모은넷",
+   "location": "경기 수원시 영통구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921771"
   }
  ]
 }
