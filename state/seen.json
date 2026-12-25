@@ -68,6 +68,7 @@
   "saramin:55583310": "2026-12-20",
   "saramin:55595293": "2026-12-19",
   "saramin:55597613": "2026-12-20",
+  "saramin:55605443": "2026-12-25",
   "saramin:55606434": "2026-12-19",
   "saramin:55609563": "2026-12-20",
   "saramin:55609945": "2026-12-19",
@@ -304,6 +305,7 @@
   "saramin:55880799": "2026-12-20",
   "saramin:55881109": "2026-12-20",
   "saramin:55881467": "2026-12-19",
+  "saramin:55881535": "2026-12-25",
   "saramin:55881800": "2026-12-19",
   "saramin:55885772": "2026-12-20",
   "saramin:55886795": "2026-12-20",
@@ -336,6 +338,7 @@
   "saramin:55918385": "2026-12-23",
   "saramin:55918845": "2026-12-23",
   "saramin:55918954": "2026-12-23",
+  "saramin:55921606": "2026-12-25",
   "saramin:55921771": "2026-12-24",
   "saramin:55921790": "2026-12-24",
   "saramin:55923032": "2026-12-24",
@@ -3378,6 +3381,45 @@
    "employment": "정규직",
    "deadline": "01/24",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931600"
+  },
+  {
+   "key": "saramin:55881535",
+   "found": "2026-12-25 14:30",
+   "new": true,
+   "category": "backend",
+   "title": "백엔드 개발자 (신입)",
+   "company": "(주)이너버스",
+   "location": "서울 영등포구",
+   "career": "신입",
+   "employment": "정규직",
+   "deadline": "01/23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55881535"
+  },
+  {
+   "key": "saramin:55921606",
+   "found": "2026-12-25 14:30",
+   "new": true,
+   "category": "backend",
+   "title": "00기업 / AWS 클라우드 인프라 구축,운영 경험 있는 Java개발자",
+   "company": "(주)이에스티소프트",
+   "location": "경기 성남시 분당구",
+   "career": "경력무관",
+   "employment": "정규직·계약직",
+   "deadline": "01/23",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921606"
+  },
+  {
+   "key": "saramin:55605443",
+   "found": "2026-12-25 14:30",
+   "new": true,
+   "category": "backend",
+   "title": "(주)투런 웹 개발자(Frontend/Fullstack) 채용 공고",
+   "company": "(주)투런",
+   "location": "경기 안양시 만안구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/17",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605443"
   }
  ]
 }
