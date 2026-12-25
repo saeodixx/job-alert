@@ -340,7 +340,9 @@
   "saramin:55921790": "2026-12-24",
   "saramin:55923032": "2026-12-24",
   "saramin:55925433": "2026-12-24",
-  "saramin:55925811": "2026-12-24"
+  "saramin:55925811": "2026-12-24",
+  "saramin:55931599": "2026-12-25",
+  "saramin:55931600": "2026-12-25"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -3350,6 +3352,32 @@
    "employment": "정규직",
    "deadline": "01/23",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921771"
+  },
+  {
+   "key": "saramin:55931599",
+   "found": "2026-12-25 11:59",
+   "new": true,
+   "category": "app",
+   "title": "[재택근무] 글로벌 앱을 함께 만들어 갈 개발자를 모집합니다.",
+   "company": "프롬프트연구소(AI연구소)",
+   "location": "경기 수원시 영통구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/24",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931599"
+  },
+  {
+   "key": "saramin:55931600",
+   "found": "2026-12-25 11:59",
+   "new": true,
+   "category": "app",
+   "title": "[재택근무] 노션을 하나의 게임으로 만들어 갈 AI 웹·앱 개발자",
+   "company": "프롬프트연구소(AI연구소)",
+   "location": "경기 수원시 영통구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/24",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931600"
   }
  ]
 }
