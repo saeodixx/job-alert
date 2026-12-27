@@ -152,6 +152,7 @@
   "saramin:55710242": "2026-12-19",
   "saramin:55710483": "2026-12-20",
   "saramin:55710619": "2026-12-20",
+  "saramin:55712348": "2026-12-27",
   "saramin:55717099": "2026-12-20",
   "saramin:55717534": "2026-12-19",
   "saramin:55717704": "2026-12-20",
@@ -2116,6 +2117,19 @@
    "employment": "계약직",
    "deadline": "내일마감",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55836611"
+  },
+  {
+   "key": "saramin:55712348",
+   "found": "2026-12-27 11:26",
+   "new": true,
+   "category": "backend",
+   "title": "(주)스튜디오아미코 VR 콘텐츠 서비스 개발자 채용 공고",
+   "company": "(주)스튜디오아미코",
+   "location": "서울 성동구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "12/30",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55712348"
   }
  ]
 }
