@@ -322,6 +322,7 @@
   "saramin:55887608": "2026-12-21",
   "saramin:55888040": "2026-12-21",
   "saramin:55888418": "2026-12-21",
+  "saramin:55888876": "2026-12-28",
   "saramin:55888903": "2026-12-21",
   "saramin:55889240": "2026-12-21",
   "saramin:55889330": "2026-12-21",
@@ -355,7 +356,10 @@
   "saramin:55925433": "2026-12-24",
   "saramin:55925811": "2026-12-24",
   "saramin:55931599": "2026-12-25",
-  "saramin:55931600": "2026-12-25"
+  "saramin:55931600": "2026-12-25",
+  "saramin:55936425": "2026-12-28",
+  "saramin:55936585": "2026-12-28",
+  "saramin:55939596": "2026-12-28"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -373,7 +377,9 @@
   "saramin|플러터|any",
   "saramin|플러터|new"
  ],
- "failures": {},
+ "failures": {
+  "saramin|Flutter|new": 1
+ },
  "warned": [],
  "listed": [
   {
@@ -1142,6 +1148,58 @@
    "employment": "정규직",
    "deadline": "12/30",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55712348"
+  },
+  {
+   "key": "saramin:55936585",
+   "found": "2026-12-28 11:46",
+   "new": true,
+   "category": "backend",
+   "title": "웹/앱 프런트 및 백엔드 프로그래머를 모십니다.",
+   "company": "㈜폴리큐브",
+   "location": "서울 강남구",
+   "career": "경력무관",
+   "employment": "정규직·계약직",
+   "deadline": "01/10",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55936585"
+  },
+  {
+   "key": "saramin:55936425",
+   "found": "2026-12-28 11:46",
+   "new": true,
+   "category": "backend",
+   "title": "(주)미러로보틱스에서 백엔드/데이터 엔지니어를 찾고 있어요",
+   "company": "(주)미러로보틱스",
+   "location": "서울 강남구",
+   "career": "경력무관",
+   "employment": "정규직·프리랜서",
+   "deadline": "01/26",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55936425"
+  },
+  {
+   "key": "saramin:55888876",
+   "found": "2026-12-28 11:46",
+   "new": true,
+   "category": "backend",
+   "title": "AI 개발자 모집 (헬스케어 / 의료 음성인식·LLM)",
+   "company": "(주)비트컴퓨터",
+   "location": "서울 서초구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/20",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888876"
+  },
+  {
+   "key": "saramin:55939596",
+   "found": "2026-12-28 11:46",
+   "new": true,
+   "category": "backend",
+   "title": "[신입] 웹 기능 개발·운영 개발자",
+   "company": "크리니티(주)",
+   "location": "서울 금천구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55939596"
   }
  ]
 }
