@@ -1,8 +1,8 @@
 # 신입 개발 공고 (Flutter · 앱 개발 · 백엔드, 서울·경기·인천)
 
-확인한 날짜: 2026-12-28 (한국 시간) · 최근 7일 동안 찾은 공고
+확인한 날짜: 2026-12-29 (한국 시간) · 최근 7일 동안 찾은 공고
 
-## 새 공고 67건
+## 새 공고 54건
 
 ### Flutter 2건
 
@@ -11,19 +11,27 @@
 - [Flutter] (주)드림텍 - (주)드림텍 2027년 1분기 상시 채용 / 경기 성남시 분당구 · 신입·경력 · 정규직 · 마감 01/05 / 발견 2026-12-23 22:28
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914865
 
-### 앱 개발 4건
+### 앱 개발 5건
 
+- [앱 개발] 디에이기획(주) - [경력/신입] 모바일 앱 (크로스플랫폼) 개발자 모집 / 서울 동대문구 · 신입·경력 · 정규직 · 마감 01/27 / 발견 2026-12-29 01:03
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944577
+- [앱 개발] 소무나(주) - AI 기반 모빌리티 플랫폼 앱 개발자 채용 / 서울 강서구 · 신입 · 정규직 · 마감 01/27 / 발견 2026-12-29 01:03
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55945198
 - [앱 개발] 프롬프트연구소(AI연구소) - [재택근무] 글로벌 앱을 함께 만들어 갈 개발자를 모집합니다. / 경기 수원시 영통구 · 경력무관 · 정규직 · 마감 01/24 / 발견 2026-12-25 11:59
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931599
 - [앱 개발] 프롬프트연구소(AI연구소) - [재택근무] 노션을 하나의 게임으로 만들어 갈 AI 웹·앱 개발자 / 경기 수원시 영통구 · 경력무관 · 정규직 · 마감 01/24 / 발견 2026-12-25 11:59
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931600
 - [앱 개발] (주)백산이엔지 - (주)백산이엔지 AI 바이브코딩 개발자(웹/앱·FDE) 신입/경력 / 경기 화성시 동탄구 · 경력무관 · 정규직 · 마감 02/01 / 발견 2026-12-23 22:28
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739439
-- [앱 개발] (주)에스티모빅 - 웹 및 모바일 애플리케이션 개발자 채용 / 경기 양주시 · 경력무관 · 정규직 · 마감 01/20 / 발견 2026-12-21 21:49
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55893587
 
-### 백엔드 61건
+### 백엔드 47건
 
+- [백엔드] 디에이기획(주) - [경력/신입] 모바일 앱 (백엔드) 개발자 모집 / 서울 동대문구 · 신입·경력 · 정규직 · 마감 01/03 / 발견 2026-12-29 01:03
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55944529
+- [백엔드] (주)이젬코 - [이젬코]플랫폼RnD센터 기획 ·화면 (FE) 개발자(신입경력)모집 / 서울 성동구 · 신입·경력 · 정규직 · 마감 채용시 / 발견 2026-12-29 01:03
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55942624
+- [백엔드] (주)동수원리케이온 - 주니어 풀스택 개발자 채용 [머니트레이너닷컴 팀] / 경기 수원시 팔달구 · 경력무관 · 정규직 · 마감 02/07 / 발견 2026-12-29 01:03
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55802878
 - [백엔드] (주)앰진 - (주)앰진 백엔드 신입·경력 채용공고 / 서울 송파구 · 신입·경력 · 정규직 · 마감 01/04 / 발견 2026-12-28 14:45
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55937685
 - [백엔드] (주)대한씨앤아이 - 소프트웨어 및 스토리지 개발 신입/경력 모집 / 서울 종로구 · 경력무관 · 정규직 · 마감 01/11 / 발견 2026-12-28 14:45
@@ -112,40 +120,6 @@
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55893368
 - [백엔드] 씨너지파트너(주) - B2B 트레이딩 플랫폼 AI 개발자 파트너를 찾습니다 :) / 서울 송파구 · 경력무관 · 정규직 · 마감 12/25 / 발견 2026-12-22 06:36
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55392591
-- [백엔드] (주)메타크라우드 - [메타크라우드] 백엔드 개발자 모집 (서울/을지로) / 서울 중구 · 경력무관 · 정규직 · 마감 01/20 / 발견 2026-12-21 21:49
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894201
-- [백엔드] (주)와플원 - Java/Spring 웹개발자 - 신입 - 주식회사 와플원 / 서울 성동구 · 신입 · 계약직 · 마감 01/20 / 발견 2026-12-21 21:49
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55897308
-- [백엔드] (주)이젬코 - [이젬코] MES/ERP 운영개발자 모집[C# .NET] / 서울 성동구 · 경력무관 · 정규직 · 마감 채용시 / 발견 2026-12-21 21:49
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55895739
-- [백엔드] (주)이젬코 - [이젬코] 솔루션개발자 모집(프로젝트 개발) [C#] (신입,경력) / 서울 성동구 · 경력무관 · 정규직 · 마감 채용시 / 발견 2026-12-21 21:49
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55896235
-- [백엔드] (주)인잡핏 - (주)인잡핏 백엔드·플랫폼 운영 담당자 채용 / 서울 마포구 · 신입·경력 · 정규직·계약직 · 마감 01/20 / 발견 2026-12-21 13:59
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888040
-- [백엔드] (주)윕스 - (주)윕스 프론트엔드/백엔드 개발자 모집(신입,경력) / 서울 마포구 · 신입·경력 · 정규직 · 마감 01/03 / 발견 2026-12-21 13:59
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55893058
-- [백엔드] 굿커리어 - 스타트기업 Databricks 개발 사원,주임급 구함(굿커리어) / 서울 강남구 · 신입·경력 · 정규직 · 마감 01/04 / 발견 2026-12-21 13:59
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55887608
-- [백엔드] (주)랩투마켓 - [전문연구요원] 로봇 웹 관제 플랫폼 개발자 모집(nodejs) / 경기 고양시 덕양구 · 신입·경력 · 정규직 · 마감 12/29 / 발견 2026-12-21 13:59
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55699133
-- [백엔드] (주)씨앤더블유코리아 - AI 개발·업무자동화 및 온라인마케팅 협업 담당자 채용 / 서울 송파구 · 경력무관 · 계약직 · 마감 02/19 / 발견 2026-12-21 10:58
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889330
-- [백엔드] (주)앰진 - (주)앰진 백엔드 신입·경력 채용공고 / 서울 송파구 · 신입·경력 · 정규직 · 마감 12/28 / 발견 2026-12-21 10:58
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55889240
-- [백엔드] 주식회사 스마트코어 - 백엔드 개발자 공고[신입 또는 경력 1년이상 5년이하] / 서울 금천구 · 신입·경력 · 정규직 · 마감 02/16 / 발견 2026-12-21 10:58
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55876637
-- [백엔드] (주)이스트게임즈 - MMORPG 클라이언트/모바일 RTS서버 프로그래머 / 서울 서초구 · 경력무관 · 정규직 · 마감 02/19 / 발견 2026-12-21 10:58
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888418
-- [백엔드] (주)건강누리 - 웹 개발자 채용[신입] / 서울 영등포구 · 신입 · 정규직 · 마감 12/26 / 발견 2026-12-21 10:58
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55690449
-- [백엔드] (주)씨에이이테크놀러지 - AI 솔루션 사업부 AI 프로그램 개발자 모집 공고 / 서울 강서구 · 신입 · 정규직 · 마감 상시채용 / 발견 2026-12-21 10:58
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55515780
-- [백엔드] (주)하나로티앤에스 - 2026년 로지스밸리그룹 하나로TNS 시스템개발팀 채용 / 경기 수원시 영통구 · 경력무관 · 정규직 · 마감 채용시 / 발견 2026-12-21 10:58
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55888903
-- [백엔드] 주식회사타임원 - [SAAS 소프트웨어] 개발 및 유지보수 담당 신입/경력 [수시채용] / 경기 오산시 · 경력무관 · 정규직 · 마감 12/27 / 발견 2026-12-21 00:37
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55688763
-- [백엔드] (주)디지털스퀘어 - 디지털스퀘어 웹(Full stack)개발자 채용 (신입/경력) / 서울 성동구 · 신입·경력 · 계약직 · 마감 01/03 / 발견 2026-12-21 00:37
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755339
 
 ## 처음부터 있던 공고
 
