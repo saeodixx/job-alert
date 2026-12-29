@@ -149,6 +149,7 @@
   "saramin:55707911": "2026-12-19",
   "saramin:55708373": "2026-12-19",
   "saramin:55709097": "2026-12-20",
+  "saramin:55709238": "2026-12-29",
   "saramin:55709324": "2026-12-20",
   "saramin:55710242": "2026-12-19",
   "saramin:55710483": "2026-12-20",
@@ -365,10 +366,16 @@
   "saramin:55939596": "2026-12-28",
   "saramin:55940621": "2026-12-28",
   "saramin:55941527": "2026-12-28",
+  "saramin:55942621": "2026-12-29",
   "saramin:55942624": "2026-12-29",
+  "saramin:55943858": "2026-12-29",
   "saramin:55944529": "2026-12-29",
   "saramin:55944577": "2026-12-29",
-  "saramin:55945198": "2026-12-29"
+  "saramin:55945198": "2026-12-29",
+  "saramin:55945249": "2026-12-29",
+  "saramin:55945733": "2026-12-29",
+  "saramin:55949448": "2026-12-29",
+  "saramin:55950301": "2026-12-29"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -1090,6 +1097,97 @@
    "employment": "정규직",
    "deadline": "02/07",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55802878"
+  },
+  {
+   "key": "saramin:55950301",
+   "found": "2026-12-29 13:37",
+   "new": true,
+   "category": "backend",
+   "title": "백엔드 개발자 채용",
+   "company": "(주)사회평론",
+   "location": "서울 마포구",
+   "career": "경력무관",
+   "employment": "계약직",
+   "deadline": "01/04",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55950301"
+  },
+  {
+   "key": "saramin:55943858",
+   "found": "2026-12-29 13:37",
+   "new": true,
+   "category": "backend",
+   "title": "Software Engineer (채용전환형 인턴)",
+   "company": "(주)제로백데브",
+   "location": "서울 구로구",
+   "career": "경력무관",
+   "employment": "인턴직",
+   "deadline": "01/27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55943858"
+  },
+  {
+   "key": "saramin:55945249",
+   "found": "2026-12-29 13:37",
+   "new": true,
+   "category": "backend",
+   "title": "[㈜레피아] 검색엔진 솔루션 Java·웹 개발자 채용 (신입·경력)",
+   "company": "㈜레피아",
+   "location": "서울 성동구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55945249"
+  },
+  {
+   "key": "saramin:55942621",
+   "found": "2026-12-29 13:37",
+   "new": true,
+   "category": "backend",
+   "title": "AI기반 풀스택 서비스 크리에이터-기획에서 개발및 런칭",
+   "company": "뉴클(주)",
+   "location": "경기 화성시",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55942621"
+  },
+  {
+   "key": "saramin:55945733",
+   "found": "2026-12-29 13:37",
+   "new": true,
+   "category": "backend",
+   "title": "Java/Jsp 개발자를 모집합니다.",
+   "company": "(주)타이드플로",
+   "location": "서울 금천구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/27",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55945733"
+  },
+  {
+   "key": "saramin:55949448",
+   "found": "2026-12-29 13:37",
+   "new": true,
+   "category": "backend",
+   "title": "[코스닥상장사 수산INT] DevOps 개발자 (신입/경력)",
+   "company": "(주)수산아이앤티",
+   "location": "서울 강남구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/28",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55949448"
+  },
+  {
+   "key": "saramin:55709238",
+   "found": "2026-12-29 13:37",
+   "new": true,
+   "category": "backend",
+   "title": "(주)엠비이 안산 및 부산 기술연구소에서 비전 개발자 모집",
+   "company": "(주)엠비이",
+   "location": "경기 안산시 상록구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "내일마감",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55709238"
   }
  ]
 }
