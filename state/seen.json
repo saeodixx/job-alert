@@ -390,7 +390,14 @@
   "saramin:55961520": "2026-12-30",
   "saramin:55962516": "2026-12-30",
   "saramin:55963777": "2026-12-30",
-  "saramin:55963876": "2026-12-30"
+  "saramin:55963876": "2026-12-30",
+  "saramin:55963942": "2026-12-30",
+  "saramin:55964340": "2026-12-30",
+  "saramin:55964761": "2026-12-30",
+  "saramin:55964773": "2026-12-30",
+  "saramin:55965811": "2026-12-30",
+  "saramin:55966473": "2026-12-30",
+  "saramin:55966576": "2026-12-30"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -1294,6 +1301,97 @@
    "employment": "정규직",
    "deadline": "01/27",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55955499"
+  },
+  {
+   "key": "saramin:55964340",
+   "found": "2026-12-30 22:57",
+   "new": true,
+   "category": "flutter",
+   "title": "ERP 및 MES 솔루션 개발자 (C#개발) 채용 공고",
+   "company": "(주)엔트로정보기술",
+   "location": "서울 금천구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/15",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964340"
+  },
+  {
+   "key": "saramin:55966473",
+   "found": "2026-12-30 22:57",
+   "new": true,
+   "category": "app",
+   "title": "[경력/신입] 모바일 앱 (프론트엔드) 개발자 모집",
+   "company": "디에이기획(주)",
+   "location": "서울 동대문구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966473"
+  },
+  {
+   "key": "saramin:55964761",
+   "found": "2026-12-30 22:57",
+   "new": true,
+   "category": "backend",
+   "title": "[아이메디신] 백엔드개발자 채용 공고",
+   "company": "(주)아이메디신",
+   "location": "서울 강남구",
+   "career": "신입",
+   "employment": "인턴직",
+   "deadline": "진행예정",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964761"
+  },
+  {
+   "key": "saramin:55966576",
+   "found": "2026-12-30 22:57",
+   "new": true,
+   "category": "backend",
+   "title": "JAVA/WEB 개발자 정직원 수시 모집 (신입/경력)",
+   "company": "(주)파이온즈",
+   "location": "서울 마포구",
+   "career": "신입·경력",
+   "employment": "정규직·계약직",
+   "deadline": "01/29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966576"
+  },
+  {
+   "key": "saramin:55965811",
+   "found": "2026-12-30 22:57",
+   "new": true,
+   "category": "backend",
+   "title": "[JAVA SI 서울역] ERP 전환 프로젝트 (5)",
+   "company": "(주)제이투이",
+   "location": "서울 중구",
+   "career": "경력무관",
+   "employment": "프리랜서",
+   "deadline": "01/29",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965811"
+  },
+  {
+   "key": "saramin:55963942",
+   "found": "2026-12-30 22:57",
+   "new": true,
+   "category": "backend",
+   "title": "Server Developer (공통)",
+   "company": "토스페이먼츠(주)",
+   "location": "서울 강남구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "01/15",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55963942"
+  },
+  {
+   "key": "saramin:55964773",
+   "found": "2026-12-30 22:57",
+   "new": true,
+   "category": "backend",
+   "title": "[에버라인] IT팀 풀스택 웹 개발자 (Backend 중심)",
+   "company": "(주)에버라인",
+   "location": "서울 강서구",
+   "career": "신입·경력",
+   "employment": "정규직·계약직",
+   "deadline": "02/28",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964773"
   }
  ]
 }
