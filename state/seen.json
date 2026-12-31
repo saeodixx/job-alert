@@ -401,7 +401,10 @@
   "saramin:55965811": "2026-12-30",
   "saramin:55966473": "2026-12-30",
   "saramin:55966576": "2026-12-30",
-  "saramin:55973264": "2026-12-31"
+  "saramin:55971671": "2026-12-31",
+  "saramin:55971700": "2026-12-31",
+  "saramin:55973264": "2026-12-31",
+  "saramin:55975630": "2026-12-31"
  },
  "seeded": [
   "saramin|Flutter|any",
@@ -1305,6 +1308,45 @@
    "employment": "정규직",
    "deadline": "01/30",
    "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55973264"
+  },
+  {
+   "key": "saramin:55971700",
+   "found": "2026-12-31 23:12",
+   "new": true,
+   "category": "app",
+   "title": "[마비노기 모바일] 연구 개발 프로그래머",
+   "company": "(주)데브캣",
+   "location": "서울 강남구",
+   "career": "경력무관",
+   "employment": "정규직",
+   "deadline": "채용시",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55971700"
+  },
+  {
+   "key": "saramin:55975630",
+   "found": "2026-12-31 23:12",
+   "new": true,
+   "category": "app",
+   "title": "[버드쉽] 웹·모바일 앱 개발자 (정규직·정규직 전환형 인턴)",
+   "company": "(주)후후인터내셔널",
+   "location": "경기 고양시 덕양구",
+   "career": "경력무관",
+   "employment": "정규직·인턴직",
+   "deadline": "채용시",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55975630"
+  },
+  {
+   "key": "saramin:55971671",
+   "found": "2026-12-31 23:12",
+   "new": true,
+   "category": "backend",
+   "title": "[FE/BE] 개발자(신입,경력) 채용(매주 금요일 Refresh Day)",
+   "company": "(주)투씨에스지",
+   "location": "서울 구로구",
+   "career": "신입·경력",
+   "employment": "정규직",
+   "deadline": "01/30",
+   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55971671"
   }
  ]
 }
