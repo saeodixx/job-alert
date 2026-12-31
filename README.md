@@ -1,19 +1,17 @@
 # 신입 개발 공고 (Flutter · 앱 개발 · 백엔드, 서울·경기·인천)
 
-확인한 날짜: 2026-12-30 (한국 시간) · 최근 7일 동안 찾은 공고
+확인한 날짜: 2026-12-31 (한국 시간) · 최근 7일 동안 찾은 공고
 
-## 새 공고 75건
+## 새 공고 67건
 
-### Flutter 3건
+### Flutter 2건
 
 - [Flutter] (주)엔트로정보기술 - ERP 및 MES 솔루션 개발자 (C#개발) 채용 공고 / 서울 금천구 · 경력무관 · 정규직 · 마감 01/15 / 발견 2026-12-30 22:57
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964340
 - [Flutter] (주)문토 - [문토/캐릭터챗] 소프트웨어 엔지니어 (신입/경력)(역삼역) / 서울 강남구 · 신입·경력 · 정규직 · 마감 01/04 / 발견 2026-12-28 14:45
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940621
-- [Flutter] (주)드림텍 - (주)드림텍 2027년 1분기 상시 채용 / 경기 성남시 분당구 · 신입·경력 · 정규직 · 마감 01/05 / 발견 2026-12-23 22:28
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55914865
 
-### 앱 개발 9건
+### 앱 개발 8건
 
 - [앱 개발] 디에이기획(주) - [경력/신입] 모바일 앱 (프론트엔드) 개발자 모집 / 서울 동대문구 · 신입·경력 · 정규직 · 마감 01/29 / 발견 2026-12-30 22:57
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55966473
@@ -31,11 +29,15 @@
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931599
 - [앱 개발] 프롬프트연구소(AI연구소) - [재택근무] 노션을 하나의 게임으로 만들어 갈 AI 웹·앱 개발자 / 경기 수원시 영통구 · 경력무관 · 정규직 · 마감 01/24 / 발견 2026-12-25 11:59
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931600
-- [앱 개발] (주)백산이엔지 - (주)백산이엔지 AI 바이브코딩 개발자(웹/앱·FDE) 신입/경력 / 경기 화성시 동탄구 · 경력무관 · 정규직 · 마감 02/01 / 발견 2026-12-23 22:28
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55739439
 
-### 백엔드 63건
+### 백엔드 57건
 
+- [백엔드] 와이앤와이메디칼(주) - [와이앤와이메디칼] AI·백엔드 개발 연구원 채용 (정규직) / 서울 영등포구 · 경력무관 · 정규직 · 마감 상시채용 / 발견 2026-12-31 12:37
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965200
+- [백엔드] (주)리티스 - 기업부설연구소 신입 개발자 채용 / 서울 강서구 · 신입·경력 · 정규직 · 마감 채용시 / 발견 2026-12-31 12:37
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55878520
+- [백엔드] 수라이프케어 - AI 서비스 풀스택 개발자(생성형 AI·LLM, OpenAI API 기반) / 경기 의정부시 · 경력무관 · 정규직 · 마감 01/29 / 발견 2026-12-31 12:37
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55965712
 - [백엔드] (주)아이메디신 - [아이메디신] 백엔드개발자 채용 공고 / 서울 강남구 · 신입 · 인턴직 · 마감 진행예정 / 발견 2026-12-30 22:57
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964761
 - [백엔드] (주)파이온즈 - JAVA/WEB 개발자 정직원 수시 모집 (신입/경력) / 서울 마포구 · 신입·경력 · 정규직·계약직 · 마감 01/29 / 발견 2026-12-30 22:57
@@ -144,24 +146,6 @@
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918019
 - [백엔드] 주식회사크루온에이아이(CrewonAI) - [크루온에이아이] AI 네이티브 풀스택 개발자 채용 / 서울 성동구 · 경력무관 · 정규직 · 마감 12/30 / 발견 2026-12-24 04:40
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706976
-- [백엔드] 서울이동통신(주) - 서울이동통신(주) Java 백엔드 개발자 채용 공고 / 서울 강남구 · 경력무관 · 계약직 · 마감 01/22 / 발견 2026-12-23 22:28
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918954
-- [백엔드] 주식회사 애드스퀘어 - 풀스택 개발자 채용 (신입/경력 · AI 실무 교육 지원) / 경기 화성시 동탄구 · 경력무관 · 정규직 · 마감 01/22 / 발견 2026-12-23 22:28
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918385
-- [백엔드] 비에스엔씨(주) - 개발자모집(C#, SQL, JAVA, Spring, WEB) / 인천 서해구 · 신입·경력 · 정규직 · 마감 01/02 / 발견 2026-12-23 22:28
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55471297
-- [백엔드] (주)세인티 - [인턴] Web 개발자 (스마트팩토리, AI 솔루션) / 서울 강서구 · 경력무관 · 계약직 · 마감 01/31 / 발견 2026-12-23 22:28
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918845
-- [백엔드] (주)시큐브 - 웹 기반 UI 개발자 (신입/경력) / 서울 구로구 · 신입·경력 · 정규직 · 마감 01/10 / 발견 2026-12-23 14:38
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55892246
-- [백엔드] (주)케이사인 - (주)케이사인에서 백앤드 개발자를 찾고 있어요 / 경기 과천시 · 경력무관 · 정규직 · 마감 01/22 / 발견 2026-12-23 12:15
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55894322
-- [백엔드] (주)에이치투넷 - (주)에이치투넷 소프트웨어 신규 개발자 채용 공고 / 경기 고양시 덕양구 · 신입 · 정규직 · 마감 01/21 / 발견 2026-12-23 12:15
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55902726
-- [백엔드] (주)에이아이매틱스 - 스마트 팩토리 AMMR 관제 시스템(FMS/MCS) 개발자 채용 / 경기 성남시 분당구 · 신입·경력 · 정규직 · 마감 01/18 / 발견 2026-12-23 12:15
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55907105
-- [백엔드] (주)에스더블유엠 - [SMM] 스마트사업부 컨버터 HW 개발자 (계약직) 채용 / 인천 서해구 · 경력무관 · 정규직·계약직 · 마감 상시채용 / 발견 2026-12-23 12:15
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55912658
 
 ## 처음부터 있던 공고
 
