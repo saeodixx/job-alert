@@ -1,18 +1,22 @@
 # 신입 개발 공고 (Flutter · 앱 개발 · 백엔드, 서울·경기·인천)
 
-확인한 날짜: 2026-12-31 (한국 시간) · 최근 7일 동안 찾은 공고
+확인한 날짜: 2027-01-01 (한국 시간) · 최근 7일 동안 찾은 공고
 
 ## 새 공고 71건
 
-### Flutter 2건
+### Flutter 3건
 
+- [Flutter] (주)엔젤로보틱스 - 2026 엔젤로보틱스 서울/하남 사업장 각 분야 채용 / 서울 광진구 · 신입·경력 · 정규직·계약직 · 마감 01/31 / 발견 2027-01-01 12:44
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55972715
 - [Flutter] (주)엔트로정보기술 - ERP 및 MES 솔루션 개발자 (C#개발) 채용 공고 / 서울 금천구 · 경력무관 · 정규직 · 마감 01/15 / 발견 2026-12-30 22:57
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55964340
 - [Flutter] (주)문토 - [문토/캐릭터챗] 소프트웨어 엔지니어 (신입/경력)(역삼역) / 서울 강남구 · 신입·경력 · 정규직 · 마감 01/04 / 발견 2026-12-28 14:45
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55940621
 
-### 앱 개발 10건
+### 앱 개발 11건
 
+- [앱 개발] 주식회사엘리코코 - (주)엘리코코 부분별 채용 [ APP개발자, UI UX 디자이너 ] / 서울 서초구 · 경력무관 · 정규직 · 마감 01/31 / 발견 2027-01-01 12:44
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55978214
 - [앱 개발] (주)데브캣 - [마비노기 모바일] 연구 개발 프로그래머 / 서울 강남구 · 경력무관 · 정규직 · 마감 채용시 / 발견 2026-12-31 23:12
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55971700
 - [앱 개발] (주)후후인터내셔널 - [버드쉽] 웹·모바일 앱 개발자 (정규직·정규직 전환형 인턴) / 경기 고양시 덕양구 · 경력무관 · 정규직·인턴직 · 마감 채용시 / 발견 2026-12-31 23:12
@@ -34,8 +38,18 @@
 - [앱 개발] 프롬프트연구소(AI연구소) - [재택근무] 노션을 하나의 게임으로 만들어 갈 AI 웹·앱 개발자 / 경기 수원시 영통구 · 경력무관 · 정규직 · 마감 01/24 / 발견 2026-12-25 11:59
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55931600
 
-### 백엔드 59건
+### 백엔드 57건
 
+- [백엔드] 굿커리어 - 중견기업 모빌리티플랫폼 백엔드개발 대리,과장급 구함(굿커리어 / 서울 강남구 · 신입·경력 · 정규직 · 마감 01/15 / 발견 2027-01-01 12:44
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974188
+- [백엔드] 아빔컨설팅주식회사(영업소) - ABeam Consulting Product Engineer 채용 / 서울 영등포구 · 신입·경력 · 정규직 · 마감 02/28 / 발견 2027-01-01 12:44
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55974860
+- [백엔드] 뉴페이스인터내셔널 - [계약직 6개월] 사내 업무 자동화 개발자(SI·사무보조) 채용 / 서울 영등포구 · 경력무관 · 계약직 · 마감 상시채용 / 발견 2027-01-01 12:44
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55978320
+- [백엔드] 해랑아이 - [계약직 6개월] 사내 업무 자동화 개발자(SI·사무보조) 채용 / 서울 영등포구 · 경력무관 · 계약직 · 마감 상시채용 / 발견 2027-01-01 12:44
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55978319
+- [백엔드] 주식회사 크노타 - 주식회사 크노타 풀스택 개발자(Product Engineer) 채용 공고 / 서울 서초구 · 경력무관 · 정규직 · 마감 01/30 / 발견 2027-01-01 12:44
+  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55975662
 - [백엔드] (주)투씨에스지 - [FE/BE] 개발자(신입,경력) 채용(매주 금요일 Refresh Day) / 서울 구로구 · 신입·경력 · 정규직 · 마감 01/30 / 발견 2026-12-31 23:12
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55971671
 - [백엔드] (주)더코더 - (주)더코더 부문 별 개발자 모집 (각 0명) / 경기 고양시 덕양구 · 경력무관 · 정규직 · 마감 01/30 / 발견 2026-12-31 14:51
@@ -140,20 +154,6 @@
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921606
 - [백엔드] (주)투런 - (주)투런 웹 개발자(Frontend/Fullstack) 채용 공고 / 경기 안양시 만안구 · 경력무관 · 정규직 · 마감 01/17 / 발견 2026-12-25 14:30
   https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55605443
-- [백엔드] (주)에이브릭스 - 실력은 성장 중이어도 좋습니다. 책임감 있는 개발자를 찾습니다 / 서울 금천구 · 경력무관 · 정규직 · 마감 01/23 / 발견 2026-12-24 22:37
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55925811
-- [백엔드] (주)시큐브 - 개발, 보안솔루션 기술지원, 보안솔루션 영업, 회계관리 부문별 채용 / 서울 구로구 · 신입·경력 · 정규직 · 마감 01/17 / 발견 2026-12-24 22:37
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921790
-- [백엔드] 마드라스체크(주) - [AI Work Agent 플로우] 엔터프라이즈 개발자 / 서울 영등포구 · 경력무관 · 정규직 · 마감 02/22 / 발견 2026-12-24 22:37
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55925433
-- [백엔드] 글로우업리즈(주) - 글로우업리즈(주) 소프트 엔지니어 (풀스택) 채용합니다. / 서울 성동구 · 경력무관 · 정규직·계약직 · 마감 01/23 / 발견 2026-12-24 22:37
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55923032
-- [백엔드] (주)모은넷 - 기술연구소 SW개발자 채용 (JAVA/C#/.NET)(신입/경력) / 경기 수원시 영통구 · 경력무관 · 정규직 · 마감 01/23 / 발견 2026-12-24 22:37
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55921771
-- [백엔드] (주)이에프엠네트웍스 - ipTIME MySQL DB 프로그래머 모집 / 경기 용인시 기흥구 · 경력무관 · 정규직 · 마감 01/31 / 발견 2026-12-24 04:40
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55918019
-- [백엔드] 주식회사크루온에이아이(CrewonAI) - [크루온에이아이] AI 네이티브 풀스택 개발자 채용 / 서울 성동구 · 경력무관 · 정규직 · 마감 12/30 / 발견 2026-12-24 04:40
-  https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55706976
 
 ## 처음부터 있던 공고
 
