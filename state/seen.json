@@ -429,7 +429,9 @@
   "saramin|플러터|any",
   "saramin|플러터|new"
  ],
- "failures": {},
+ "failures": {
+  "saramin|Flutter|new": 1
+ },
  "warned": [],
  "listed": [
   {
